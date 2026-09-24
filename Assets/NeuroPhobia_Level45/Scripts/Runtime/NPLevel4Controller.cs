@@ -57,8 +57,12 @@ namespace NeuroPhobia.Level45
         // Ya no hay que permanecer encima del orbe durante la mirada.
         private bool pointArmed;
 
+        private Camera[] cachedCameras;
+        private NPDesktopFallbackPlayer cachedDesktopPlayer;
         private void Start()
         {
+            cachedCameras = FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            cachedDesktopPlayer = FindFirstObjectByType<NPDesktopFallbackPlayer>(FindObjectsInactive.Include);
             FindSpiderVisuals();
             playerCamera = FindActivePlayerCamera();
             ConfigureLevelHud();
@@ -237,8 +241,7 @@ namespace NeuroPhobia.Level45
 
         private Camera FindActivePlayerCamera()
         {
-            NPDesktopFallbackPlayer desktopPlayer =
-                FindFirstObjectByType<NPDesktopFallbackPlayer>();
+            NPDesktopFallbackPlayer desktopPlayer = cachedDesktopPlayer;
 
             if (desktopPlayer != null &&
                 desktopPlayer.enabled &&
@@ -249,9 +252,7 @@ namespace NeuroPhobia.Level45
                 return desktopPlayer.playerCamera;
             }
 
-            Camera[] cameras = FindObjectsByType<Camera>(
-                FindObjectsInactive.Exclude,
-                FindObjectsSortMode.None);
+            Camera[] cameras = cachedCameras;
 
             string preferredName =
                 XRSettings.isDeviceActive ? "main camera" : "desktop";
@@ -259,6 +260,7 @@ namespace NeuroPhobia.Level45
             foreach (Camera cameraComponent in cameras)
             {
                 if (cameraComponent != null &&
+                    cameraComponent.gameObject.activeInHierarchy &&
                     cameraComponent.enabled &&
                     cameraComponent.name.ToLowerInvariant()
                         .Contains(preferredName))

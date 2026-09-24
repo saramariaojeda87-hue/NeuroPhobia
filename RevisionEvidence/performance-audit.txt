@@ -1,0 +1,9 @@
+MainMenu: renderers=0; lights=1; shadow lights=1
+Nivel1: renderers=20; lights=1; shadow lights=1
+MESH_REVISAR Nivel1/Consultorio_Moderno vertices=86970
+Nivel2: renderers=165; lights=9; shadow lights=1
+Nivel3: renderers=164; lights=13; shadow lights=1
+Nivel4: renderers=24; lights=4; shadow lights=0
+Nivel5: renderers=49; lights=4; shadow lights=0
+MESH_REVISAR Nivel5/skitchenSink_body vertices=146194
+MESH_REVISAR Nivel5/stove_gas vertices=92540

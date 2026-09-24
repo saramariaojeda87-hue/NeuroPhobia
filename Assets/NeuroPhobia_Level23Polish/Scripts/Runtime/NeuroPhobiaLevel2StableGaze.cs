@@ -25,8 +25,12 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
     [Header("Referencias opcionales")]
     public Renderer spiderRenderer;
 
+    private NeuroPhobiaControlModeSelector selector;
+    private float nextHudUpdate;
     private float currentTime;
     private float bestAttempt;
+    private float savedBest;
+    private int shownCurrent = -1, shownBest = -1, shownRequired = -1;
     private float lostGazeTime;
     private bool completed;
 
@@ -42,7 +46,9 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
 
     private void Start()
     {
+        selector = FindFirstObjectByType<NeuroPhobiaControlModeSelector>();
         bestAttempt = PlayerPrefs.GetFloat(BestKey, 0f);
+        savedBest = bestAttempt;
 
         DisableOldLevel2GazeControllers();
         DisableOldLevel2Hud();
@@ -76,8 +82,6 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
 
         if (spiderRenderer == null || !spiderRenderer.gameObject.activeInHierarchy)
         {
-            FindSpider();
-
             if (spiderRenderer == null)
             {
                 instructionText.text = "Buscando la araña...";
@@ -123,7 +127,7 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
             }
         }
 
-        UpdateHud(looking);
+        if (Time.unscaledTime >= nextHudUpdate) { nextHudUpdate = Time.unscaledTime + .1f; UpdateHud(looking); }
     }
 
     private bool IsLookingAtSpider(Camera camera)
@@ -155,71 +159,7 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
         return angle <= acceptedGazeAngle;
     }
 
-    private Camera GetActiveGameplayCamera()
-    {
-        GameObject desktop = FindSceneObject("NP_DesktopPlayer_Normalizado");
-
-        if (desktop == null)
-        {
-            desktop = FindSceneObject("NP_DesktopPlayer_Niveles45");
-        }
-
-        if (desktop != null && desktop.activeInHierarchy)
-        {
-            Camera desktopCamera =
-                desktop.GetComponentInChildren<Camera>(true);
-
-            if (desktopCamera != null &&
-                desktopCamera.enabled &&
-                desktopCamera.gameObject.activeInHierarchy)
-            {
-                return desktopCamera;
-            }
-        }
-
-        GameObject xr = FindSceneObject("XR Origin (XR Rig)");
-
-        if (xr == null)
-        {
-            xr = FindSceneObject("XR Origin");
-        }
-
-        if (xr != null && xr.activeInHierarchy)
-        {
-            Camera xrCamera =
-                xr.GetComponentInChildren<Camera>(true);
-
-            if (xrCamera != null &&
-                xrCamera.enabled &&
-                xrCamera.gameObject.activeInHierarchy)
-            {
-                return xrCamera;
-            }
-        }
-
-        if (Camera.main != null &&
-            Camera.main.enabled &&
-            Camera.main.gameObject.activeInHierarchy)
-        {
-            return Camera.main;
-        }
-
-        Camera[] cameras = Camera.allCameras;
-
-        for (int i = 0; i < cameras.Length; i++)
-        {
-            Camera camera = cameras[i];
-
-            if (camera != null &&
-                camera.enabled &&
-                camera.gameObject.activeInHierarchy)
-            {
-                return camera;
-            }
-        }
-
-        return null;
-    }
+    private Camera GetActiveGameplayCamera() => selector != null ? selector.ActiveGameplayCamera : Camera.main;
 
     private void FindSpider()
     {
@@ -379,14 +319,7 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
         }
     }
 
-    private bool IsControlSelectorVisible()
-    {
-        GameObject selectorUi =
-            GameObject.Find("NP_UI_Seleccion_PC_RV");
-
-        return selectorUi != null &&
-               selectorUi.activeInHierarchy;
-    }
+    private bool IsControlSelectorVisible() => selector != null && selector.CurrentMode == NeuroPhobiaControlModeSelector.ControlMode.None;
 
     private void BuildHud()
     {
@@ -396,6 +329,7 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
         root.transform.SetParent(transform, false);
 
         hudCanvas = root.AddComponent<Canvas>();
+        root.AddComponent<FinalReviewCanvas>();
         hudCanvas.renderMode = RenderMode.ScreenSpaceOverlay;
         hudCanvas.overrideSorting = true;
         hudCanvas.sortingOrder = 32000;
@@ -577,18 +511,20 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
             return;
         }
 
-        timerText.text =
+        int current = Mathf.RoundToInt(currentTime * 10), best = Mathf.RoundToInt(bestAttempt * 10), required = Mathf.RoundToInt(requiredSeconds);
+        if (shownCurrent != current || shownRequired != required) timerText.text =
             "Mirada continua: " +
             currentTime.ToString("0.0", CultureInfo.InvariantCulture) +
             " / " +
             requiredSeconds.ToString("0", CultureInfo.InvariantCulture) +
             " s";
 
-        bestText.text =
+        if (shownBest != best) bestText.text =
             "Mejor intento: " +
             bestAttempt.ToString("0.0", CultureInfo.InvariantCulture) +
             " s";
 
+        shownCurrent = current; shownBest = best; shownRequired = required;
         instructionText.text =
             looking
                 ? "Bien. Mantén la mirada en la araña."
@@ -603,8 +539,10 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
 
     private void SaveBest()
     {
+        if (savedBest == bestAttempt) return;
         PlayerPrefs.SetFloat(BestKey, bestAttempt);
         PlayerPrefs.Save();
+        savedBest = bestAttempt;
     }
 
     private IEnumerator CompleteLevel()
@@ -615,6 +553,12 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
         }
 
         completed = true;
+        var metrics = FindFirstObjectByType<MetricsCollector>();
+        if (SessionManager.Instance != null) {
+            var result = metrics != null ? metrics.BuildMetrics(true) : new LevelMetrics();
+            result.level = 2; result.levelPassed = true; result.gazeTimeOnSpider = currentTime;
+            SessionManager.Instance.AddLevelMetrics(result);
+        }
         SaveBest();
 
         if (hudCanvas != null)
@@ -659,6 +603,7 @@ public sealed class NeuroPhobiaLevel2StableGaze : MonoBehaviour
         root.transform.SetParent(transform, false);
 
         completionCanvas = root.AddComponent<Canvas>();
+        root.AddComponent<FinalReviewCanvas>();
         completionCanvas.renderMode =
             RenderMode.ScreenSpaceOverlay;
         completionCanvas.overrideSorting = true;

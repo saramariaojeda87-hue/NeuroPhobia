@@ -13,6 +13,8 @@ public class SessionManager : MonoBehaviour
     private SessionReport report;
     private float sessionStartTime;
     private FastAPIClient apiClient;
+    public bool LastSaveSucceeded { get; private set; }
+    public string LastReportPath { get; private set; }
 
     private void Awake()
     {
@@ -49,6 +51,7 @@ public class SessionManager : MonoBehaviour
     {
         if (report == null) StartSession(1);
         report.levelMetrics.Add(metrics);
+        SaveReportLocally();
 
         if (apiClient != null) StartCoroutine(apiClient.PostLevelMetrics(SessionId, metrics.level, metrics));
     }
@@ -77,10 +80,13 @@ public class SessionManager : MonoBehaviour
             string json = JsonUtility.ToJson(report, true);
             string path = Path.Combine(Application.persistentDataPath, $"session_{SessionId}.json");
             File.WriteAllText(path, json);
+            LastReportPath = path;
+            LastSaveSucceeded = true;
             Debug.Log($"NeuroPhobia: reporte guardado en {path}");
         }
         catch (Exception ex)
         {
+            LastSaveSucceeded = false;
             Debug.LogWarning($"NeuroPhobia: no se pudo guardar reporte local. {ex.Message}");
         }
     }

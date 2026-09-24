@@ -25,20 +25,23 @@ public sealed class NeuroPhobiaLevel2SafeDistance : MonoBehaviour
     [Min(0f)]
     public float boundaryPadding = 0.08f;
 
+    private Camera xrHead;
     private Canvas warningCanvas;
     private TMP_Text warningText;
+    private CharacterController desktopController, xrController;
 
     private void Start()
     {
         ResolveReferences();
+        desktopController = desktopPlayer ? desktopPlayer.GetComponent<CharacterController>() : null;
+        xrController = xrOrigin ? xrOrigin.GetComponent<CharacterController>() : null;
+        xrHead = xrOrigin != null ? xrOrigin.GetComponentInChildren<Camera>(true) : null;
         BuildWarningUI();
         SetWarning(false);
     }
 
     private void LateUpdate()
     {
-        ResolveReferences();
-
         if (spiderTarget == null)
         {
             SetWarning(false);
@@ -54,7 +57,7 @@ public sealed class NeuroPhobiaLevel2SafeDistance : MonoBehaviour
         }
 
         Vector3 spiderPos = spiderTarget.position;
-        Vector3 playerPos = player.position;
+        Vector3 playerPos = xrHead != null && xrOrigin.activeInHierarchy ? xrHead.transform.position : player.position;
 
         Vector2 spiderXZ = new Vector2(spiderPos.x, spiderPos.z);
         Vector2 playerXZ = new Vector2(playerPos.x, playerPos.z);
@@ -85,7 +88,7 @@ public sealed class NeuroPhobiaLevel2SafeDistance : MonoBehaviour
         corrected.x = spiderPos.x + delta.x * safeRadius;
         corrected.z = spiderPos.z + delta.y * safeRadius;
 
-        MovePlayerSafely(player.gameObject, corrected);
+        MovePlayerSafely(player.gameObject, player.position + corrected - playerPos);
         SetWarning(true);
     }
 
@@ -124,7 +127,7 @@ public sealed class NeuroPhobiaLevel2SafeDistance : MonoBehaviour
 
     private void MovePlayerSafely(GameObject player, Vector3 corrected)
     {
-        CharacterController controller = player.GetComponent<CharacterController>();
+        CharacterController controller = player == desktopPlayer ? desktopController : xrController;
 
         if (controller != null)
         {
@@ -206,6 +209,7 @@ public sealed class NeuroPhobiaLevel2SafeDistance : MonoBehaviour
         root.transform.SetParent(transform, false);
 
         warningCanvas = root.AddComponent<Canvas>();
+        root.AddComponent<FinalReviewCanvas>();
         warningCanvas.renderMode = RenderMode.ScreenSpaceOverlay;
         warningCanvas.overrideSorting = true;
         warningCanvas.sortingOrder = 32500;

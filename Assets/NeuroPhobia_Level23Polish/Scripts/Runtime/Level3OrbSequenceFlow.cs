@@ -27,9 +27,14 @@ public sealed class Level3OrbSequenceFlow : MonoBehaviour
     private float messageUntil;
     private bool completed;
     private float previousTimeScale = 1f;
+    private Transform[] cachedPlayers;
+    private CharacterController[] cachedControllers;
+    private static readonly string[] PreferredPlayers = { "NP_DesktopPlayer_Normalizado", "DesktopTestRig", "XR Origin (XR Rig)" };
 
     private void Start()
     {
+        cachedPlayers = FindObjectsByType<Transform>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        cachedControllers = FindObjectsByType<CharacterController>(FindObjectsInactive.Include, FindObjectsSortMode.None);
         ResolvePlayer();
         orbs = orbs.Where(o => o != null).Distinct().ToList();
         for (int i = 0; i < orbs.Count; i++) orbs[i].SetActive(i == 0);
@@ -117,14 +122,13 @@ public sealed class Level3OrbSequenceFlow : MonoBehaviour
 
     private void ResolvePlayer()
     {
-        string[] preferred = { "NP_DesktopPlayer_Normalizado", "DesktopTestRig", "XR Origin (XR Rig)" };
-        foreach (string name in preferred)
+        foreach (string name in PreferredPlayers)
         {
-            GameObject candidate = GameObject.Find(name);
-            if (candidate != null && candidate.activeInHierarchy) { playerRoot = candidate.transform; return; }
+            foreach (var candidate in cachedPlayers)
+                if (candidate && candidate.name == name && candidate.gameObject.activeInHierarchy) { playerRoot = candidate; return; }
         }
-        CharacterController controller = FindFirstObjectByType<CharacterController>();
-        if (controller != null) playerRoot = controller.transform;
+        foreach (var controller in cachedControllers)
+            if (controller && controller.gameObject.activeInHierarchy) { playerRoot = controller.transform; return; }
     }
 
     private void OnDestroy()

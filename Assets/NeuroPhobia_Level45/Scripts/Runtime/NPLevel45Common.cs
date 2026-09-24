@@ -1,4 +1,6 @@
 using System.Linq;
+using System.Collections.Generic;
+using UnityEngine.SceneManagement;
 using TMPro;
 using UnityEngine;
 
@@ -6,6 +8,20 @@ namespace NeuroPhobia.Level45
 {
     public static class NPLevel45Camera
     {
+        private static Camera[] cameras;
+        private static readonly Dictionary<Transform, Renderer[]> renderersByTarget = new Dictionary<Transform, Renderer[]>();
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetCache()
+        {
+            cameras = null;
+            renderersByTarget.Clear();
+            SceneManager.sceneLoaded -= SceneLoaded;
+            SceneManager.sceneLoaded += SceneLoaded;
+            SceneManager.sceneUnloaded -= SceneUnloaded;
+            SceneManager.sceneUnloaded += SceneUnloaded;
+        }
+        private static void SceneLoaded(Scene scene, LoadSceneMode mode) { cameras = null; renderersByTarget.Clear(); }
+        private static void SceneUnloaded(Scene scene) { cameras = null; renderersByTarget.Clear(); }
         public static Camera Find()
         {
             Camera tagged = Camera.main;
@@ -14,13 +30,9 @@ namespace NeuroPhobia.Level45
                 return tagged;
             }
 
-            return Object.FindObjectsByType<Camera>(
-                    FindObjectsInactive.Exclude,
-                    FindObjectsSortMode.None)
-                .FirstOrDefault(cameraComponent =>
-                    cameraComponent != null &&
-                    cameraComponent.enabled &&
-                    cameraComponent.gameObject.activeInHierarchy);
+            if (cameras == null) cameras = Object.FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            foreach (var camera in cameras) if (camera && camera.isActiveAndEnabled) return camera;
+            return null;
         }
 
         public static Vector3 TargetCenter(Transform target)
@@ -30,7 +42,11 @@ namespace NeuroPhobia.Level45
                 return Vector3.zero;
             }
 
-            Renderer[] renderers = target.GetComponentsInChildren<Renderer>(true);
+            if (!renderersByTarget.TryGetValue(target, out var renderers))
+            {
+                renderers = target.GetComponentsInChildren<Renderer>(true);
+                renderersByTarget.Add(target, renderers);
+            }
             if (renderers.Length == 0)
             {
                 return target.position;

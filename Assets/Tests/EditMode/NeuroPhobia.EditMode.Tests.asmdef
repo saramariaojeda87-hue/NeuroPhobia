@@ -1,0 +1,9 @@
+﻿{
+  "name": "NeuroPhobia.EditMode.Tests",
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

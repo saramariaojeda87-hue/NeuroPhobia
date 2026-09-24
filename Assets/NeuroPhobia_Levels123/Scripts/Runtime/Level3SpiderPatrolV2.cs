@@ -37,6 +37,8 @@ public class Level3SpiderPatrolV2 : MonoBehaviour
     private Vector3 visualBasePosition;
     private Quaternion visualBaseRotation;
     private bool hasAnimatorMotion;
+    private Renderer[] cachedRenderers;
+    private readonly RaycastHit[] groundHits = new RaycastHit[32];
     private Vector3 initialSpawn;
     private Quaternion initialRotation;
     private float stableGroundY;
@@ -53,6 +55,7 @@ public class Level3SpiderPatrolV2 : MonoBehaviour
 
     private void Start()
     {
+        cachedRenderers = GetComponentsInChildren<Renderer>(true);
         initialSpawn = transform.position;
         initialRotation = transform.rotation;
         stableGroundY = initialSpawn.y;
@@ -231,46 +234,19 @@ public class Level3SpiderPatrolV2 : MonoBehaviour
     private void SnapToGroundSafe()
     {
         Vector3 origin = transform.position + Vector3.up * groundRayHeight;
-
-        RaycastHit[] hits = Physics.RaycastAll(
-            origin,
-            Vector3.down,
-            groundRayHeight * 3f,
-            groundMask,
-            QueryTriggerInteraction.Ignore);
-
-        foreach (RaycastHit hit in hits.OrderBy(candidate => candidate.distance))
+        int count = Physics.RaycastNonAlloc(origin, Vector3.down, groundHits, groundRayHeight * 3f, groundMask, QueryTriggerInteraction.Ignore);
+        float nearest = float.PositiveInfinity;
+        float y = stableGroundY;
+        for(int i=0; i<count; i++)
         {
-            if (hit.collider == null)
-            {
-                continue;
-            }
-
-            Transform hitTransform = hit.collider.transform;
-
-            if (hitTransform == transform ||
-                hitTransform.IsChildOf(transform))
-            {
-                continue;
-            }
-
-            if (hit.normal.y < 0.20f)
-            {
-                continue;
-            }
-
-            Vector3 position = transform.position;
-            position.y = hit.point.y + groundOffset;
-            transform.position = position;
-            stableGroundY = position.y;
-            return;
+            var hit = groundHits[i];
+            if(hit.collider == null || hit.transform == transform || hit.transform.IsChildOf(transform) || hit.normal.y < .2f || hit.distance >= nearest) continue;
+            nearest = hit.distance;
+            y = hit.point.y + groundOffset;
         }
-
-        Vector3 fallback = transform.position;
-        fallback.y = stableGroundY;
-        transform.position = fallback;
+        var position = transform.position; position.y = y;
+        transform.position = position; stableGroundY = y;
     }
-
     private bool RoutePositionIsInvalid()
     {
         if (float.IsNaN(transform.position.x) ||
@@ -318,8 +294,8 @@ public class Level3SpiderPatrolV2 : MonoBehaviour
 
     private void EnsureVisible()
     {
-        foreach (Renderer rendererComponent in
-                 GetComponentsInChildren<Renderer>(true))
+        if (cachedRenderers == null) return;
+        foreach (Renderer rendererComponent in cachedRenderers)
         {
             rendererComponent.enabled = true;
         }

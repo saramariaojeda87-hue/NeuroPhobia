@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="11" result="Passed" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0,143435">
+  <test-suite type="TestSuite" id="1000" name="ProyectoFinal" fullname="ProyectoFinal" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.143435" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1015" name="NeuroPhobia.EditMode.Tests.dll" fullname="C:/NeuroPhobia/Library/ScriptAssemblies/NeuroPhobia.EditMode.Tests.dll" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.121516" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="7856" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="FinalReviewEditTests" fullname="FinalReviewEditTests" classname="FinalReviewEditTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.118319" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="ParameterizedMethod" id="1008" name="LevelNamesAreBounded" fullname="FinalReviewEditTests.LevelNamesAreBounded" classname="FinalReviewEditTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.063893" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1003" name="LevelNamesAreBounded(-2,&quot;Nivel1&quot;)" fullname="FinalReviewEditTests.LevelNamesAreBounded(-2,&quot;Nivel1&quot;)" methodname="LevelNamesAreBounded" classname="FinalReviewEditTests" runstate="Runnable" seed="471947139" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.040865" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1004" name="LevelNamesAreBounded(1,&quot;Nivel1&quot;)" fullname="FinalReviewEditTests.LevelNamesAreBounded(1,&quot;Nivel1&quot;)" methodname="LevelNamesAreBounded" classname="FinalReviewEditTests" runstate="Runnable" seed="1495011420" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.000410" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1005" name="LevelNamesAreBounded(3,&quot;Nivel3&quot;)" fullname="FinalReviewEditTests.LevelNamesAreBounded(3,&quot;Nivel3&quot;)" methodname="LevelNamesAreBounded" classname="FinalReviewEditTests" runstate="Runnable" seed="2115075568" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.000222" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1006" name="LevelNamesAreBounded(5,&quot;Nivel5&quot;)" fullname="FinalReviewEditTests.LevelNamesAreBounded(5,&quot;Nivel5&quot;)" methodname="LevelNamesAreBounded" classname="FinalReviewEditTests" runstate="Runnable" seed="1334730246" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.000175" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1007" name="LevelNamesAreBounded(8,&quot;Nivel5&quot;)" fullname="FinalReviewEditTests.LevelNamesAreBounded(8,&quot;Nivel5&quot;)" methodname="LevelNamesAreBounded" classname="FinalReviewEditTests" runstate="Runnable" seed="51142712" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.000170" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-case id="1014" name="Metrics_ContactClampsNegativeValuesAndCopiesLists" fullname="FinalReviewEditTests.Metrics_ContactClampsNegativeValuesAndCopiesLists" methodname="Metrics_ContactClampsNegativeValuesAndCopiesLists" classname="FinalReviewEditTests" runstate="Runnable" seed="2087725672" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.013793" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="SessionReport_RoundTripPreservesMetrics" fullname="FinalReviewEditTests.SessionReport_RoundTripPreservesMetrics" methodname="SessionReport_RoundTripPreservesMetrics" classname="FinalReviewEditTests" runstate="Runnable" seed="1734458541" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.002969" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1012" name="SpiderCountIsBounded" fullname="FinalReviewEditTests.SpiderCountIsBounded" classname="FinalReviewEditTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.003946" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1009" name="SpiderCountIsBounded(0,1)" fullname="FinalReviewEditTests.SpiderCountIsBounded(0,1)" methodname="SpiderCountIsBounded" classname="FinalReviewEditTests" runstate="Runnable" seed="1469173182" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.001184" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1010" name="SpiderCountIsBounded(3,3)" fullname="FinalReviewEditTests.SpiderCountIsBounded(3,3)" methodname="SpiderCountIsBounded" classname="FinalReviewEditTests" runstate="Runnable" seed="1636094650" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.000233" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1011" name="SpiderCountIsBounded(9,5)" fullname="FinalReviewEditTests.SpiderCountIsBounded(9,5)" methodname="SpiderCountIsBounded" classname="FinalReviewEditTests" runstate="Runnable" seed="3180623" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.000174" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-case id="1013" name="TaskManager_RejectsUnknownIdsAndDuplicateCompletions" fullname="FinalReviewEditTests.TaskManager_RejectsUnknownIdsAndDuplicateCompletions" methodname="TaskManager_RejectsUnknownIdsAndDuplicateCompletions" classname="FinalReviewEditTests" runstate="Runnable" seed="789456480" result="Passed" start-time="2026-09-18 20:46:26Z" end-time="2026-09-18 20:46:26Z" duration="0.009810" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: C:/Users/USUARIO/AppData/LocalLow/DefaultCompany/ProyectoFinal\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

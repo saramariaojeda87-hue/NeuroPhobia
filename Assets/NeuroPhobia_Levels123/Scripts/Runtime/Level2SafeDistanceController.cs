@@ -9,8 +9,15 @@ public class Level2SafeDistanceController : MonoBehaviour
     public float returnMargin = 0.35f;
     public float checkInterval = 0.08f;
     private float timer;
+    private Transform[] cachedPlayers;
+    private CharacterController[] cachedControllers;
 
-    private void Start() => ResolvePlayer();
+    private void Start()
+    {
+        cachedPlayers = FindObjectsByType<Transform>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        cachedControllers = FindObjectsByType<CharacterController>(FindObjectsInactive.Include, FindObjectsSortMode.InstanceID);
+        ResolvePlayer();
+    }
 
     private void Update()
     {
@@ -34,12 +41,17 @@ public class Level2SafeDistanceController : MonoBehaviour
 
     private void ResolvePlayer()
     {
-        GameObject desktop = GameObject.Find("DesktopTestRig");
+        GameObject desktop = FindCached("DesktopTestRig");
         if (desktop != null && desktop.activeInHierarchy) { playerRoot = desktop.transform; return; }
-        GameObject xr = GameObject.Find("XR Origin (XR Rig)");
+        GameObject xr = FindCached("XR Origin (XR Rig)");
         if (xr != null) { playerRoot = xr.transform; return; }
-        CharacterController cc = FindFirstObjectByType<CharacterController>();
-        if (cc != null) playerRoot = cc.transform;
+        foreach (var cc in cachedControllers) if (cc && cc.gameObject.activeInHierarchy) { playerRoot = cc.transform; break; }
+    }
+
+    private GameObject FindCached(string name)
+    {
+        foreach (var item in cachedPlayers) if (item && item.name == name && item.gameObject.activeInHierarchy) return item.gameObject;
+        return null;
     }
 
     private void MovePlayerTo(Vector3 position)

@@ -25,6 +25,7 @@ public sealed class NeuroPhobiaLevel3OrbCompatibility : MonoBehaviour
     private int currentIndex;
     private bool completed;
     private NeuroPhobiaControlModeSelector selector;
+    private Camera desktopCamera, xrCamera;
 
     private void Start()
     {
@@ -32,6 +33,8 @@ public sealed class NeuroPhobiaLevel3OrbCompatibility : MonoBehaviour
             FindFirstObjectByType<NeuroPhobiaControlModeSelector>();
 
         ResolvePlayers();
+        desktopCamera = desktopPlayer ? desktopPlayer.GetComponentInChildren<Camera>(true) : null;
+        xrCamera = xrOrigin ? xrOrigin.GetComponentInChildren<Camera>(true) : null;
         DiscoverOrbs();
         PrepareOrbs();
     }
@@ -52,13 +55,7 @@ public sealed class NeuroPhobiaLevel3OrbCompatibility : MonoBehaviour
 
         if (orbs.Count < 2)
         {
-            DiscoverOrbs();
-            PrepareOrbs();
-
-            if (orbs.Count < 2)
-            {
-                return;
-            }
+            return;
         }
 
         Transform playerPoint = GetActivePlayerPoint();
@@ -461,13 +458,11 @@ public sealed class NeuroPhobiaLevel3OrbCompatibility : MonoBehaviour
 
     private Transform GetActivePlayerPoint()
     {
-        ResolvePlayers();
-
         if (desktopPlayer != null &&
             desktopPlayer.activeInHierarchy)
         {
             Camera camera =
-                desktopPlayer.GetComponentInChildren<Camera>(true);
+                desktopCamera;
 
             return camera != null
                 ? camera.transform
@@ -478,7 +473,7 @@ public sealed class NeuroPhobiaLevel3OrbCompatibility : MonoBehaviour
             xrOrigin.activeInHierarchy)
         {
             Camera camera =
-                xrOrigin.GetComponentInChildren<Camera>(true);
+                xrCamera;
 
             return camera != null
                 ? camera.transform

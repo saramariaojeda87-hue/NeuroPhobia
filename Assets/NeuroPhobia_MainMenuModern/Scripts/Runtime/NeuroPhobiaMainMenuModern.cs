@@ -53,13 +53,14 @@ public sealed class NeuroPhobiaMainMenuModern : MonoBehaviour
         uiRoot.transform.SetParent(transform, false);
 
         Canvas canvas = uiRoot.AddComponent<Canvas>();
+        uiRoot.AddComponent<FinalReviewCanvas>();
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
         canvas.overrideSorting = true;
         canvas.sortingOrder = 30000;
 
         CanvasScaler scaler = uiRoot.AddComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
-        scaler.referenceResolution = new Vector2(1440f, 900f);
+        scaler.referenceResolution = new Vector2(1920f, 1080f);
         scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
         scaler.matchWidthOrHeight = 0.5f;
 
@@ -387,7 +388,7 @@ public sealed class NeuroPhobiaMainMenuModern : MonoBehaviour
             card.transform,
             4,
             "CONTACTO VIRTUAL",
-            "Interacción cercana en un entorno doméstico.",
+            "Observación y contacto controlado en un laboratorio.",
             0.23f,
             () => LoadLevel("Nivel4"));
 
@@ -862,6 +863,9 @@ public sealed class NeuroPhobiaMainMenuModern : MonoBehaviour
             return;
         }
 
+        Time.timeScale = 1f;
+        if (SessionManager.Instance != null && (sceneName == "Nivel1" || string.IsNullOrEmpty(SessionManager.Instance.SessionId)))
+            SessionManager.Instance.StartSession(3);
         SceneManager.LoadSceneAsync(sceneName);
     }
 

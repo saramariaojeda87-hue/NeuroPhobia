@@ -6,6 +6,8 @@ public class SessionReport
 {
     public string sessionId;
     public int phobiaGrade;
+    // Optional for older reports (0 = not recorded). Set only by Nivel5.
+    public int activeSpiderCount;
     public float totalDuration;
     public List<LevelMetrics> levelMetrics = new List<LevelMetrics>();
     public string timestamp;

@@ -5,6 +5,7 @@ using UnityEngine.Networking;
 
 public class FastAPIClient : MonoBehaviour
 {
+    [SerializeField] private bool integrationEnabled = false;
     [SerializeField] private string baseUrl = "http://localhost:8000";
     [SerializeField] private int timeoutSeconds = 5;
 
@@ -33,6 +34,7 @@ public class FastAPIClient : MonoBehaviour
 
     public IEnumerator GetAdaptiveCommand(string sessionId, System.Action<string> onCommand)
     {
+        if (!integrationEnabled) { onCommand?.Invoke("none"); yield break; }
         string url = $"{baseUrl}/api/session/command/{sessionId}";
         using (UnityWebRequest request = UnityWebRequest.Get(url))
         {
@@ -52,6 +54,7 @@ public class FastAPIClient : MonoBehaviour
 
     private IEnumerator PostJson(string endpoint, string json)
     {
+        if (!integrationEnabled) yield break;
         byte[] data = Encoding.UTF8.GetBytes(json);
         using (UnityWebRequest request = new UnityWebRequest(baseUrl + endpoint, "POST"))
         {

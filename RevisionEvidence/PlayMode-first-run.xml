@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Failed(Child)" total="7" passed="0" failed="7" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-09-18 21:05:06Z" end-time="2026-09-18 21:05:34Z" duration="27,7928779">
+  <test-suite type="TestSuite" id="1013" name="ProyectoFinal" fullname="ProyectoFinal" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-09-18 21:05:06Z" end-time="2026-09-18 21:05:34Z" duration="27.792878" total="7" passed="0" failed="7" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1009" name="NeuroPhobia.PlayMode.Tests.dll" fullname="C:/NeuroPhobia/Library/ScriptAssemblies/NeuroPhobia.PlayMode.Tests.dll" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-09-18 21:05:06Z" end-time="2026-09-18 21:05:34Z" duration="27.760768" total="7" passed="0" failed="7" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="16392" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1001" name="FinalReviewSmokeTests" fullname="FinalReviewSmokeTests" classname="FinalReviewSmokeTests" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-09-18 21:05:06Z" end-time="2026-09-18 21:05:34Z" duration="27.754979" total="7" passed="0" failed="7" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1008" name="DomesticTasksSaveReportLocally" fullname="FinalReviewSmokeTests.DomesticTasksSaveReportLocally" methodname="DomesticTasksSaveReportLocally" classname="FinalReviewSmokeTests" runstate="Runnable" seed="2093489816" result="Failed" start-time="2026-09-18 21:05:06Z" end-time="2026-09-18 21:05:12Z" duration="5.933258" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Log] NeuroPhobia: sesion iniciada 46924c6e-8080-49c3-ba6e-a789dc5dcfee'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[SessionManager:StartSession (int) (at Assets/Scripts/Control/SessionManager.cs:47)
+FinalReviewSceneServices:Awake () (at Assets/Scripts/Control/FinalReviewSceneServices.cs:17)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[NeuroPhobia: sesion iniciada 46924c6e-8080-49c3-ba6e-a789dc5dcfee
+[NeuroPhobia XR] Escena cargada: Nivel5
+NeuroPhobia: reporte guardado en C:/Users/USUARIO/AppData/LocalLow/DefaultCompany/ProyectoFinal\session_46924c6e-8080-49c3-ba6e-a789dc5dcfee.json
+NeuroPhobia: reporte guardado en C:/Users/USUARIO/AppData/LocalLow/DefaultCompany/ProyectoFinal\session_46924c6e-8080-49c3-ba6e-a789dc5dcfee.json
+NeuroPhobia: sesion finalizada.
+]]></output>
+        </test-case>
+        <test-case id="1002" name="MainMenuLoads" fullname="FinalReviewSmokeTests.MainMenuLoads" methodname="MainMenuLoads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="1115056065" result="Failed" start-time="2026-09-18 21:05:12Z" end-time="2026-09-18 21:05:13Z" duration="1.518063" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Log] [NeuroPhobia XR] Escena cargada: MainMenu'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[NeuroPhobiaControlModeSelector:Start () (at Assets/NeuroPhobia_PlayerFix/Scripts/Runtime/NeuroPhobiaControlModeSelector.cs:82)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: MainMenu
+]]></output>
+        </test-case>
+        <test-case id="1003" name="Nivel1Loads" fullname="FinalReviewSmokeTests.Nivel1Loads" methodname="Nivel1Loads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="778685962" result="Failed" start-time="2026-09-18 21:05:13Z" end-time="2026-09-18 21:05:24Z" duration="10.807562" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Log] [NeuroPhobia XR] Escena cargada: Nivel1'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[NeuroPhobiaControlModeSelector:Start () (at Assets/NeuroPhobia_PlayerFix/Scripts/Runtime/NeuroPhobiaControlModeSelector.cs:82)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: Nivel1
+]]></output>
+        </test-case>
+        <test-case id="1004" name="Nivel2Loads" fullname="FinalReviewSmokeTests.Nivel2Loads" methodname="Nivel2Loads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="302639286" result="Failed" start-time="2026-09-18 21:05:24Z" end-time="2026-09-18 21:05:26Z" duration="2.277334" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Log] [NeuroPhobia XR] Escena cargada: Nivel2'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[NeuroPhobiaControlModeSelector:Start () (at Assets/NeuroPhobia_PlayerFix/Scripts/Runtime/NeuroPhobiaControlModeSelector.cs:82)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: Nivel2
+]]></output>
+        </test-case>
+        <test-case id="1005" name="Nivel3Loads" fullname="FinalReviewSmokeTests.Nivel3Loads" methodname="Nivel3Loads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="874380287" result="Failed" start-time="2026-09-18 21:05:26Z" end-time="2026-09-18 21:05:28Z" duration="2.013056" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Log] [NeuroPhobia XR] Escena cargada: Nivel3'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[NeuroPhobiaControlModeSelector:Start () (at Assets/NeuroPhobia_PlayerFix/Scripts/Runtime/NeuroPhobiaControlModeSelector.cs:82)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: Nivel3
+]]></output>
+        </test-case>
+        <test-case id="1006" name="Nivel4Loads" fullname="FinalReviewSmokeTests.Nivel4Loads" methodname="Nivel4Loads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="925179361" result="Failed" start-time="2026-09-18 21:05:28Z" end-time="2026-09-18 21:05:31Z" duration="2.768621" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Log] [NeuroPhobia XR] Escena cargada: Nivel4'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[NeuroPhobiaControlModeSelector:Start () (at Assets/NeuroPhobia_PlayerFix/Scripts/Runtime/NeuroPhobiaControlModeSelector.cs:82)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: Nivel4
+]]></output>
+        </test-case>
+        <test-case id="1007" name="Nivel5Loads" fullname="FinalReviewSmokeTests.Nivel5Loads" methodname="Nivel5Loads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="560228390" result="Failed" start-time="2026-09-18 21:05:31Z" end-time="2026-09-18 21:05:34Z" duration="2.392680" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Log] [NeuroPhobia XR] Escena cargada: Nivel5'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[NeuroPhobiaControlModeSelector:Start () (at Assets/NeuroPhobia_PlayerFix/Scripts/Runtime/NeuroPhobiaControlModeSelector.cs:82)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: Nivel5
+Saving results to: C:/Users/USUARIO/AppData/LocalLow/DefaultCompany/ProyectoFinal\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

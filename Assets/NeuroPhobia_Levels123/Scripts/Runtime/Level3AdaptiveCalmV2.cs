@@ -25,12 +25,14 @@ public class Level3AdaptiveCalmV2 : MonoBehaviour
     private float lastPositionTime;
     private Quaternion lastHeadRotation;
     private float cooldownUntil;
+    private NeuroPhobiaControlModeSelector selector;
 
     private void OnEnable() => GameStateManager.OnStateChanged += HandleState;
     private void OnDisable() => GameStateManager.OnStateChanged -= HandleState;
 
     private void Start()
     {
+        selector = FindFirstObjectByType<NeuroPhobiaControlModeSelector>();
         ResolvePlayer();
         if (Camera.main != null) lastHeadRotation = Camera.main.transform.rotation;
         if (playerRoot != null) lastPlayerPosition = playerRoot.position;
@@ -45,7 +47,11 @@ public class Level3AdaptiveCalmV2 : MonoBehaviour
         timer += Time.deltaTime;
         if (timer < sampleInterval) return;
         timer = 0f;
-        if (playerRoot == null || !playerRoot.gameObject.activeInHierarchy) ResolvePlayer();
+        if ((playerRoot == null || !playerRoot.gameObject.activeInHierarchy) && selector)
+        {
+            var root = selector.desktopPlayer && selector.desktopPlayer.activeInHierarchy ? selector.desktopPlayer : selector.xrOrigin;
+            if (root) playerRoot = root.transform;
+        }
         if (playerRoot == null || spiderTarget == null || Camera.main == null) return;
 
         float headDelta = Quaternion.Angle(lastHeadRotation, Camera.main.transform.rotation);
@@ -111,7 +117,7 @@ public class Level3AdaptiveCalmV2 : MonoBehaviour
 
     private void ResolvePlayer()
     {
-        GameObject desktop = GameObject.Find("DesktopTestRig");
+        GameObject desktop = GameObject.Find("NP_DesktopPlayer_Normalizado");
         if (desktop != null && desktop.activeInHierarchy) { playerRoot = desktop.transform; return; }
         GameObject xr = GameObject.Find("XR Origin (XR Rig)");
         if (xr != null) playerRoot = xr.transform;

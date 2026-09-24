@@ -1,0 +1,445 @@
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Desk.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Floor/RugDoorMat.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Mirror1.prefab
+ASSET Assets/Scenes/Nivel3_BACKUP_MegaFix.unity
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Shelf1.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Props/Books.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Floor/Floor4m.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Climb/Climbing Wall.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Props/Switch.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)DeskLight.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Gaze Interactables.prefab
+BROKEN_REF Gaze Hover Simple Interactable/XRSimpleInteractable/m_FirstHoverEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+BROKEN_REF Gaze Hover Simple Interactable/XRSimpleInteractable/m_LastHoverExited.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+BROKEN_REF Gaze Assisted Simple Interactable/XRSimpleInteractable/m_FirstHoverEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+BROKEN_REF Gaze Assisted Simple Interactable/XRSimpleInteractable/m_LastHoverExited.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+BROKEN_REF Gaze Select/Deselect Simple Interactable/XRSimpleInteractable/m_FirstHoverEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+BROKEN_REF Gaze Select/Deselect Simple Interactable/XRSimpleInteractable/m_LastHoverExited.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+BROKEN_REF Gaze Select/Deselect Simple Interactable/XRSimpleInteractable/m_LastSelectExited.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgument
+ASSET Assets/Scenes/Nivel3_BACKUP_Antes_SotanoEnorme.unity
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Container1.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoScene.unity
+BROKEN_REF Fill Area Background/Image/m_Sprite
+BROKEN_REF Template/Image/m_Sprite
+BROKEN_REF Handle/Image/m_Sprite
+BROKEN_REF Background/Image/m_Sprite
+BROKEN_REF Handle Visual/Image/m_Sprite
+BROKEN_REF Background/Image/m_Sprite
+BROKEN_REF Handle Visual/Image/m_Sprite
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)MediaConsole.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Floor/RugRectangleLong.prefab
+ASSET Assets/Scenes/Nivel1.unity
+OBJECT Directional Light active=True pos=(115.00, 122.00, -75.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT XR Origin (XR Rig) active=False pos=(1.80, 0.00, -38.30) scale=(1.00, 1.00, 1.00) components=Transform,XROrigin,CharacterController,InputActionManager,XRInputModalityManager,XRGazeAssistance
+OBJECT Main Camera active=False pos=(1.80, 0.00, -38.30) scale=(1.00, 1.00, 1.00) components=Transform,Camera,AudioListener,TrackedPoseDriver,UniversalAdditionalCameraData
+OBJECT XR Device Simulator active=False pos=(0.81, 0.00, -6.59) scale=(1.00, 1.00, 1.00) components=Transform,XRDeviceSimulator,SimulatedDeviceLifecycleManager,SimulatedHandExpressionManager
+OBJECT cubitosuwu active=True pos=(-34.91, 1.71, -11.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT EventSystem active=True pos=(2.13, 1.28, -7.94) scale=(1.00, 1.00, 1.00) components=Transform,EventSystem,XRUIInputModule
+OBJECT LevelManagers active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,LevelBootstrap,MetricsCollector,AdaptiveCommandPoller
+OBJECT bathroomFloor active=True pos=(-1.32, 0.05, -38.00) scale=(2000.00, 800.00, 700.00) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT bathroomFloor (1) active=True pos=(-4.99, 2.41, -38.22) scale=(600.00, 600.00, 500.00) components=Transform,MeshFilter,MeshRenderer
+OBJECT Nivel1_AutoSetup active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Level1ExposureController
+OBJECT CanvasPsicoeducacion_WorldSpace active=True pos=(-1.58, 5.15, -49.57) scale=(0.01, 0.01, 0.01) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster
+OBJECT Button_Continuar_Nivel2 active=False pos=(0.33, 2.15, -38.98) scale=(0.01, 0.01, 0.01) components=RectTransform,CanvasRenderer,Image,Button,SceneButtonLoader
+OBJECT BreathingSphere_Placeholder active=True pos=(2.42, 1.64, -40.25) scale=(0.25, 0.25, 0.25) components=Transform,MeshFilter,SphereCollider,MeshRenderer,BreathingGuide,BreathingSphereGuide
+OBJECT BreathingSphere_Placeholder (1) active=True pos=(0.92, 1.64, -36.45) scale=(0.25, 0.25, 0.25) components=Transform,MeshFilter,SphereCollider,MeshRenderer,BreathingGuide,BreathingSphereGuide
+OBJECT NP_ENV_NIVEL1_CONSULTORIO active=True pos=(0.00, 0.00, -41.60) scale=(1.00, 1.00, 1.00) components=Transform,AudioSource
+OBJECT DesktopTestRig active=False pos=(0.82, 0.00, 3.42) scale=(1.00, 1.00, 1.00) components=Transform,CharacterController,NeuroPhobiaDesktopRig
+OBJECT DesktopCamera active=False pos=(1.50, 1.97, -38.03) scale=(1.00, 1.00, 1.00) components=Transform,Camera,AudioListener,UniversalAdditionalCameraData
+OBJECT PisoCollider active=False pos=(3.06, -0.47, -38.10) scale=(30.00, 1.00, 10.00) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT NP_DesktopPlayer_Normalizado active=True pos=(1.80, 0.07, -38.30) scale=(1.00, 1.00, 1.00) components=Transform,CharacterController,NeuroPhobiaDesktopController
+OBJECT DesktopCamera active=True pos=(1.80, 1.67, -38.30) scale=(1.00, 1.00, 1.00) components=Transform,Camera,AudioListener
+OBJECT NP_PisoCollider_Normalizado active=True pos=(-0.85, -0.11, -38.80) scale=(10.00, 0.20, 55.46) components=Transform,MeshFilter,BoxCollider,MeshRenderer
+OBJECT NP_COLISIONES_NIVEL1_GENERADAS active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT NP_Nivel1_SecuenciaMirada active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Level1SequentialGazeFlow
+OBJECT NP_Nivel1_UI_Secuencia active=True pos=(320.00, 240.00, 0.00) scale=(0.38, 0.38, 0.38) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster
+OBJECT NP_Seleccion_Modo_Control active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,NeuroPhobiaControlModeSelector
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)ShowerTemperature.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Interactors/Teleport Interactor.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/ChairDinningB.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/ChairDinningA.prefab
+ASSET Assets/_Recovery/0.unity
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)CeilingLight.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)DoubleBed.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Interactables/Torus.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)CornerLight.prefab
+ASSET Assets/Scenes/Nivel4_BACKUP_AntesCasaBonita.unity
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Interactors/Right_NearFarInteractor.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Props/PlantPotMedium.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)CoffeTable.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/UI/ModalSingleButton.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/Wall2m.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Dresser.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Teleport/Snap Teleport Anchor.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Controllers/XR Controller Left.prefab
+ASSET Assets/Scenes/Nivel5_BACKUP_MegaFix.unity
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)CornerSofa_pillowT.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)ShoeRack.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/TableNarrowDoubleDraw.prefab
+ASSET Assets/Scenes/Nivel3.unity
+OBJECT Directional Light active=True pos=(55.90, 2.20, 33.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT XR Origin (XR Rig) active=False pos=(-0.36, 1.04, 1.68) scale=(3.35, 3.35, 3.35) components=Transform,XROrigin,CharacterController,InputActionManager,XRInputModalityManager,XRGazeAssistance
+OBJECT Main Camera active=False pos=(-1.33, 2.12, 6.77) scale=(3.35, 3.35, 3.35) components=Transform,Camera,AudioListener,TrackedPoseDriver
+OBJECT XR Device Simulator active=False pos=(0.81, 0.00, -6.59) scale=(1.00, 1.00, 1.00) components=Transform,XRDeviceSimulator,SimulatedDeviceLifecycleManager,SimulatedHandExpressionManager
+OBJECT cubitosuwu active=True pos=(-34.91, 1.71, -11.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT EventSystem active=True pos=(2.13, 1.28, -7.94) scale=(1.00, 1.00, 1.00) components=Transform,EventSystem,XRUIInputModule
+OBJECT LevelManagers active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,LevelBootstrap,MetricsCollector,AdaptiveCommandPoller
+OBJECT Nivel3_AutoSetup active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,MetricsCollector,Level3ProgressControllerV2,Level3AdaptiveCalmV2
+OBJECT CanvasHUD_Nivel3 active=False pos=(0.00, 2.10, 2.40) scale=(0.01, 0.01, 0.01) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster,Level3HUD
+OBJECT NP_OLD_N3_SOTANO_PEQUENO_DESACTIVADO active=False pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,AudioSource
+OBJECT Luz_Emergencia active=False pos=(0.00, 2.30, 8.50) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT DesktopTestRig active=False pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,CharacterController,NeuroPhobiaDesktopRig
+OBJECT DesktopCamera active=False pos=(0.00, 1.65, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Camera,AudioListener,UniversalAdditionalCameraData
+OBJECT Overlay_Respiracion_Nivel3 active=False pos=(0.00, 0.00, 0.00) scale=(0.00, 0.00, 0.00) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster,AudioSource
+OBJECT Panel active=False pos=(0.00, 0.00, 0.00) scale=(0.00, 0.00, 0.00) components=RectTransform,CanvasRenderer,Image,CalmPulseUI
+OBJECT NP_NIVEL3_FINAL active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Level3OrbSequenceFlow
+OBJECT NP_UI_NIVEL3_FIJA active=False pos=(0.00, 0.00, 0.00) scale=(0.00, 0.00, 0.00) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster
+OBJECT NP_Guardia_Arana_Nivel3 active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Level3SpiderVisibilityGuard
+OBJECT NP_DesktopPlayer_Normalizado active=True pos=(-0.36, 1.04, 1.68) scale=(1.00, 1.00, 1.00) components=Transform,CharacterController,NeuroPhobiaDesktopController
+OBJECT DesktopCamera active=True pos=(-0.36, 1.64, 1.68) scale=(1.00, 1.00, 1.00) components=Transform,Camera,AudioListener,UniversalAdditionalCameraData
+OBJECT NP_Seleccion_Modo_Control active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,NeuroPhobiaControlModeSelector
+OBJECT NP_NIVEL3_ORBES_REALES active=True pos=(1.00, 0.00, 4.00) scale=(1.00, 1.00, 1.00) components=Transform,NPLevel3RealOrbs
+OBJECT NP_Orbe_1_Azul active=True pos=(-21.43, 0.60, 17.68) scale=(0.55, 0.55, 0.55) components=Transform,MeshFilter,SphereCollider,MeshRenderer,Light,UniversalAdditionalLightData
+OBJECT NP_Orbe_2_Naranja active=False pos=(21.57, 0.60, -12.32) scale=(0.55, 0.55, 0.55) components=Transform,MeshFilter,SphereCollider,MeshRenderer,Light,UniversalAdditionalLightData
+OBJECT NP_PUNTO_INICIO_EXACTO active=True pos=(-0.36, 1.04, 1.68) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT NP_ENV_NIVEL3_SOTANO_ENORME_FINAL active=True pos=(-0.43, 0.00, 2.68) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT Luz_Fria_1 active=True pos=(-0.43, 3.80, -14.32) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Luz_Fria_2 active=True pos=(-0.43, 3.80, -3.32) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Luz_Fria_3 active=True pos=(-0.43, 3.80, 8.68) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Luz_Fria_4 active=True pos=(-0.43, 3.80, 19.68) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Luz_Fria_5 active=True pos=(-21.43, 3.60, 2.68) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Luz_Fria_6 active=True pos=(20.57, 3.60, 2.68) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Emergencia_Roja_1 active=True pos=(-29.43, 3.20, -17.32) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Emergencia_Roja_2 active=True pos=(28.57, 3.20, -17.32) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Emergencia_Roja_3 active=True pos=(-29.43, 3.20, 22.68) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Emergencia_Roja_4 active=True pos=(28.57, 3.20, 22.68) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzIndustrialExtra_1 active=True pos=(-24.43, 3.70, -14.32) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_2 active=True pos=(-12.43, 3.70, -14.32) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_3 active=True pos=(-0.43, 3.70, -14.32) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_4 active=True pos=(11.57, 3.70, -14.32) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_5 active=True pos=(23.57, 3.70, -14.32) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_6 active=True pos=(-24.43, 3.70, 2.68) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_7 active=True pos=(-12.43, 3.70, 2.68) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_8 active=True pos=(-0.43, 3.70, 2.68) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_9 active=True pos=(11.57, 3.70, 2.68) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_10 active=True pos=(23.57, 3.70, 2.68) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_11 active=True pos=(-24.43, 3.70, 19.68) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_12 active=True pos=(-12.43, 3.70, 19.68) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_13 active=True pos=(-0.43, 3.70, 19.68) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_14 active=True pos=(11.57, 3.70, 19.68) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT LuzIndustrialExtra_15 active=True pos=(23.57, 3.70, 19.68) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT NP_WolfSpider_Nivel3_Patrol active=True pos=(-1.50, 0.18, 5.00) scale=(1.00, 1.00, 1.00) components=Transform,BoxCollider,Level3SpiderPatrolV2,AranaController
+OBJECT NP_DECORACION_EXTRA_NIVEL3 active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT Luz_Lateral_1 active=True pos=(-4.40, 2.00, 3.50) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Luz_Lateral_2 active=True pos=(4.40, 2.00, 7.30) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT NP_ORBES_NIVEL3 active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT Orbe_1_3m active=False pos=(-0.64, 0.93, 2.13) scale=(0.42, 0.42, 0.42) components=Transform,MeshFilter,MeshRenderer,Level3OrbVisual,Light,UniversalAdditionalLightData
+OBJECT Orbe_2_1m active=False pos=(-1.21, 0.93, 4.04) scale=(0.42, 0.42, 0.42) components=Transform,MeshFilter,MeshRenderer,Level3OrbVisual,Light,UniversalAdditionalLightData
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/TableRectangleMedium.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Interactables/Torus-Cut.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Teleport/Blocking Teleport Reticle.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Lights/LightCeliing.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Climb/Ladder.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/ShelvesMediumA.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)BedsideTable.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Props/VaseTall.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Floor/RugRectangleSmall.prefab
+ASSET Assets/Old Table&Chair/Scene01.unity
+ASSET Assets/Old Table&Chair/Prefabs/Table_01.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/UI/Icon Toggle.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Chair2.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/WallWindowBay4m.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/TableNarrowSingleDraw.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)LaunchTable_vase4.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Props/VaseRoundBottom.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)KitchenIsland.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Interactables/Blaser.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Floor/Floor3m.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/UI/MinMaxSlider.prefab
+BROKEN_REF Fill Area Background/Image/m_Sprite
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Climb/Multi Floor Ladder.prefab
+ASSET Assets/Scenes/Nivel2_BACKUP_Antes_ParqueGrande.unity
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Minifridge.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Interactables/Pot.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/UI/TextButton.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Far Grab Samples.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/Wall4m.prefab
+ASSET Assets/Scenes/Nivel4.unity
+OBJECT Directional Light active=True pos=(55.90, 2.20, 33.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT XR Origin (XR Rig) active=False pos=(0.00, 0.00, -3.70) scale=(3.35, 3.35, 3.35) components=Transform,XROrigin,CharacterController,InputActionManager,XRInputModalityManager,XRGazeAssistance
+OBJECT Main Camera active=False pos=(0.00, 4.56, -3.70) scale=(3.35, 3.35, 3.35) components=Transform,Camera,AudioListener,TrackedPoseDriver
+OBJECT XR Device Simulator active=False pos=(0.81, 0.00, -6.59) scale=(1.00, 1.00, 1.00) components=Transform,XRDeviceSimulator,SimulatedDeviceLifecycleManager,SimulatedHandExpressionManager
+OBJECT cubitosuwu active=False pos=(-34.91, 1.71, -11.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT EventSystem active=True pos=(2.13, 1.28, -7.94) scale=(1.00, 1.00, 1.00) components=Transform,EventSystem,XRUIInputModule
+OBJECT bathroomFloor active=False pos=(-4.61, 0.01, -5.53) scale=(755.30, 1037.00, 816.42) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT bathroomFloor (1) active=False pos=(2.93, 0.01, -5.53) scale=(755.30, 1037.00, 816.42) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT bathroomFloor (2) active=False pos=(2.93, 0.01, -13.02) scale=(755.30, 1037.00, 693.00) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT bathroomFloor (3) active=False pos=(-4.61, 0.01, -13.02) scale=(755.30, 1037.00, 693.00) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT Old House scene active=False pos=(-8.49, 0.09, -8.50) scale=(2.66, 2.66, 2.66) components=Transform
+OBJECT Door active=False pos=(6.17, 0.17, -8.51) scale=(281.40, 102.00, 270.40) components=Transform,MeshFilter,MeshRenderer
+OBJECT Grass 02 active=False pos=(21.36, 0.08, -5.80) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT LevelManagers active=False pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,LevelBootstrap,MetricsCollector,AdaptiveCommandPoller
+OBJECT Nivel4_AutoSetup active=False pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Level4ContactTimer,MetricsCollector
+OBJECT ContactoVirtual_10s_Placeholder active=False pos=(0.00, 1.20, -4.94) scale=(0.80, 0.80, 0.80) components=Transform,MeshFilter,SphereCollider,MeshRenderer,LevelCompletionTrigger
+OBJECT CanvasHUD_Nivel4 active=False pos=(0.00, 2.10, -3.84) scale=(0.01, 0.01, 0.01) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster,Level4HUD
+OBJECT Terrario_Nivel4 active=False pos=(0.00, 1.25, -3.74) scale=(1.00, 1.00, 1.00) components=Transform,BoxCollider,Level4TerrariumController
+OBJECT CaveSpider_Nivel4_Terrario active=False pos=(0.00, 2.23, -3.74) scale=(20.00, 20.00, 20.00) components=Transform,MeshFilter,MeshRenderer,AranaController,BoxCollider,Level4SpiderHandCrawl
+OBJECT NP_LEVEL4_FINAL active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT NP_Spider_Level4 active=True pos=(2.70, 0.06, 2.20) scale=(1.00, 1.00, 1.00) components=Transform,BoxCollider,NPNaturalSpiderPatrol
+OBJECT L4_Exposure_1 active=True pos=(-8.50, 0.42, -5.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,NPOrbPulse,UniversalAdditionalLightData
+OBJECT L4_Exposure_2 active=True pos=(-9.70, 0.42, 7.30) scale=(1.00, 1.00, 1.00) components=Transform,Light,NPOrbPulse,UniversalAdditionalLightData
+OBJECT L4_Exposure_3 active=True pos=(9.60, 0.42, 6.30) scale=(1.00, 1.00, 1.00) components=Transform,Light,NPOrbPulse,UniversalAdditionalLightData
+OBJECT NP_Level4_HUD active=True pos=(320.00, 240.00, 0.00) scale=(0.38, 0.38, 0.38) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster,TrackedDeviceGraphicRaycaster,NPFixedCanvasCameraBinder
+OBJECT NP_Level4_Controller active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,NPLevel4Controller
+OBJECT Luz_Sala_Principal active=True pos=(0.00, 3.55, 4.20) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Luz_Comedor active=True pos=(-10.30, 3.25, 8.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Luz_Lectura active=True pos=(10.40, 2.65, 6.10) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Luz_Entrada active=True pos=(0.00, 3.45, -6.50) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT Luz_Escalera active=True pos=(11.00, 3.10, -6.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT NP_DesktopPlayer_Normalizado active=True pos=(0.00, 0.00, -3.70) scale=(1.00, 1.00, 1.00) components=Transform,CharacterController,NeuroPhobiaDesktopController
+OBJECT DesktopCamera active=True pos=(0.00, 1.65, -3.70) scale=(1.00, 1.00, 1.00) components=Transform,Camera,AudioListener,UniversalAdditionalCameraData
+OBJECT NP_Seleccion_Modo_Control active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,NeuroPhobiaControlModeSelector
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Floor/Floor2m.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/UI/Icon Button.prefab
+ASSET Assets/Scenes/Nivel4_BACKUP_Antes_CasaEnorme.unity
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Mirror3.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Interactables/Push Button.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Props/VaseSmall.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)LaunchTable_vase1.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/XR Origin (XR Rig).prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Floor/RugRectangleMedium.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/SofaDouble.prefab
+ASSET Assets/Old Table&Chair/Prefabs/Chair_01.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Interactors/Poke Interactor.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)CoffeTable_smallPlant.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Drawer1.prefab
+ASSET Assets/Scenes/Nivel4_BACKUP_MegaFix.unity
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/UI/Dropdown.prefab
+BROKEN_REF Template/Image/m_Sprite
+BROKEN_REF Handle/Image/m_Sprite
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/TableSquareMedium.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Storage1.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Props/VaseTallBottle.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/Wall1m.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)ShowerFace.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/WallWindowTall4m.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)DiningChair.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Lamp.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/XR Device Simulator/XR Device Simulator.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Sofa_pillowT.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/ShelvesTallA.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Interactables Sample.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Poke Interactions Sample.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Container4.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Floor/Floor1m.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Interactors/Gaze Interactor.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)CornerSofa.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Interactables/Confetti.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Teleport/Directional Teleport Reticle.prefab
+ASSET Assets/Scenes/SampleScene.unity
+OBJECT Directional Light active=True pos=(55.90, 2.20, 33.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT XR Origin (XR Rig) active=True pos=(1.14, 1.75, -6.73) scale=(3.35, 3.35, 3.35) components=Transform,XROrigin,CharacterController,InputActionManager,XRInputModalityManager,XRGazeAssistance
+OBJECT Main Camera active=True pos=(1.14, 6.31, -6.73) scale=(3.35, 3.35, 3.35) components=Transform,Camera,AudioListener,TrackedPoseDriver
+OBJECT XR Device Simulator active=False pos=(0.81, 0.00, -6.59) scale=(1.00, 1.00, 1.00) components=Transform,XRDeviceSimulator,SimulatedDeviceLifecycleManager,SimulatedHandExpressionManager
+OBJECT cubitosuwu active=True pos=(-34.91, 1.71, -11.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT EventSystem active=True pos=(2.13, 1.28, -7.94) scale=(1.00, 1.00, 1.00) components=Transform,EventSystem,XRUIInputModule
+OBJECT Table_01 active=True pos=(-1.75, 0.01, -5.86) scale=(1.56, 1.56, 1.56) components=Transform
+OBJECT Chair_01 active=True pos=(-1.63, 0.21, -10.22) scale=(5.54, 1.85, 1.85) components=Transform
+OBJECT bathroomFloor active=True pos=(-4.61, 0.01, -5.53) scale=(755.30, 1037.00, 816.42) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT bathroomFloor (1) active=True pos=(2.93, 0.01, -5.53) scale=(755.30, 1037.00, 816.42) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT bathroomFloor (2) active=True pos=(2.93, 0.01, -13.02) scale=(755.30, 1037.00, 693.00) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT bathroomFloor (3) active=True pos=(-4.61, 0.01, -13.02) scale=(755.30, 1037.00, 693.00) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT 3 active=True pos=(-0.49, 1.74, -6.06) scale=(1.75, 1.75, 1.75) components=Transform
+OBJECT frasco active=True pos=(-1.68, 1.81, -6.38) scale=(0.24, 0.19, 0.24) components=Transform
+OBJECT CaveSpider active=True pos=(-1.48, 2.02, -5.89) scale=(10.77, 10.77, 10.77) components=Transform,MeshFilter,MeshRenderer
+OBJECT Old House scene active=True pos=(-8.49, 0.09, -8.50) scale=(2.66, 2.66, 2.66) components=Transform
+OBJECT Door active=True pos=(6.17, 0.17, -8.51) scale=(281.40, 102.00, 270.40) components=Transform,MeshFilter,MeshRenderer
+OBJECT Grass 02 active=True pos=(21.36, 0.08, -5.80) scale=(1.00, 1.00, 1.00) components=Transform
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/WallCornerOuter.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Sofa.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Door.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Props/Mug.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/WallDoorFrame2m.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Floor/Floor2x4m.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/UI/Text Toggle.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)SoapDispenser.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/WallWindow2m.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Container3.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/XR Device Simulator/UI/XR Device Simulator UI.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Permissions Manager.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Teleport/Teleport Anchor.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)BathroomSink.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/TableRectangleShort.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/SofaArmChair.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Affordances/HighlightInteractionAffordance.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)LaunchTable.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/UI/Interactive Controls.prefab
+BROKEN_REF Fill Area Background/Image/m_Sprite
+BROKEN_REF Template/Image/m_Sprite
+BROKEN_REF Handle/Image/m_Sprite
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Rack.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Affordances/PokePointerAffordance.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)SmokeVent.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/InteractionAffordance.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Lights/LampTall.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/UI/Scroll UI Sample.prefab
+BROKEN_REF Background/Image/m_Sprite
+BROKEN_REF Handle Visual/Image/m_Sprite
+BROKEN_REF Background/Image/m_Sprite
+BROKEN_REF Handle Visual/Image/m_Sprite
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)SingleBed.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Props/PlantPotRoundMedium.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)KitchenSink.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/TunnelingVignette/TunnelingVignette.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)LaunchTable_vase2.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Lights/LightCeliingDome.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)WaterGarden.prefab
+ASSET Assets/Scenes/Nivel2.unity
+OBJECT Directional Light active=True pos=(55.90, 2.20, 33.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT XR Origin (XR Rig) active=False pos=(0.70, 0.00, -6.38) scale=(3.35, 3.35, 3.35) components=Transform,XROrigin,CharacterController,InputActionManager,XRInputModalityManager,XRGazeAssistance
+OBJECT Main Camera active=False pos=(-0.82, 4.57, -7.15) scale=(3.35, 3.35, 3.35) components=Transform,Camera,AudioListener,TrackedPoseDriver,UniversalAdditionalCameraData
+OBJECT XR Device Simulator active=False pos=(0.81, 0.00, -6.59) scale=(1.00, 1.00, 1.00) components=Transform,XRDeviceSimulator,SimulatedDeviceLifecycleManager,SimulatedHandExpressionManager
+OBJECT cubitosuwu active=True pos=(-34.91, 1.71, -11.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT EventSystem active=True pos=(2.13, 1.28, -7.94) scale=(1.00, 1.00, 1.00) components=Transform,EventSystem,XRUIInputModule
+OBJECT LevelManagers active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,LevelBootstrap,MetricsCollector,AdaptiveCommandPoller
+OBJECT Nivel2_AutoSetup active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Level2GazeTimer,MetricsCollector,Level2SafeDistanceController
+OBJECT ZonaExclusion_8m active=False pos=(4.76, 1.08, -3.04) scale=(6.00, 0.05, 6.00) components=Transform,MeshFilter,SphereCollider,MeshRenderer,ExclusionZoneMessage,Level2ExclusionZone
+OBJECT CanvasHUD_Nivel2 active=False pos=(0.00, 2.20, 3.00) scale=(0.01, 0.01, 0.01) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster,Level2HUD
+OBJECT Button_Continuar_Nivel3 active=False pos=(1.21, 2.57, -5.40) scale=(0.01, 0.01, 0.01) components=RectTransform,CanvasRenderer,Image,Button,SceneButtonLoader
+OBJECT NP_ENV_NIVEL2_JARDIN_REALISTA active=False pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,AudioSource
+OBJECT DesktopTestRig active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,CharacterController,NeuroPhobiaDesktopRig
+OBJECT DesktopCamera active=True pos=(0.00, 1.65, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Camera,AudioListener,UniversalAdditionalCameraData
+OBJECT NP_NIVEL2_FINAL active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Level2ScreenGazeFlow
+OBJECT NP_UI_NIVEL2_FIJA active=True pos=(320.00, 240.00, 0.00) scale=(0.38, 0.38, 0.38) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster
+OBJECT NP_DesktopPlayer_Normalizado active=True pos=(0.70, 0.00, -6.38) scale=(1.00, 1.00, 1.00) components=Transform,CharacterController,NeuroPhobiaDesktopController
+OBJECT DesktopCamera active=True pos=(0.70, 2.62, -6.38) scale=(1.00, 1.00, 1.00) components=Transform,Camera,AudioListener
+OBJECT NP_Seleccion_Modo_Control active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,NeuroPhobiaControlModeSelector
+OBJECT NP_Nivel2_MiradaEstable active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,NeuroPhobiaLevel2StableGaze
+OBJECT NP_Nivel2_Limite_DistanciaSegura active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,NeuroPhobiaLevel2SafeDistance
+OBJECT NP_ENV_NIVEL2_PARQUE_GRANDE_FINAL active=True pos=(0.35, 0.00, 1.81) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT Luz_Farol_1 active=True pos=(-4.65, 2.00, -13.19) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT Luz_Farol_2 active=True pos=(5.35, 2.00, -13.19) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT Luz_Farol_3 active=True pos=(-4.65, 2.00, -4.19) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT Luz_Farol_4 active=True pos=(5.35, 2.00, -4.19) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT Luz_Farol_5 active=True pos=(-4.65, 2.00, 6.81) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT Luz_Farol_6 active=True pos=(5.35, 2.00, 6.81) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT Luz_Farol_7 active=True pos=(-4.65, 2.00, 16.81) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT Luz_Farol_8 active=True pos=(5.35, 2.00, 16.81) scale=(1.00, 1.00, 1.00) components=Transform,Light
+OBJECT NP_WolfSpider_Nivel2_Static active=True pos=(0.00, 0.86, 10.00) scale=(1.00, 1.00, 1.00) components=Transform,BoxCollider,AranaController,Level2SpiderIdleLife
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Interactors/Left_NearFarInteractor.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Chair1.prefab
+ASSET Assets/Scenes/MainMenu.unity
+OBJECT Directional Light active=True pos=(0.00, 3.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT MainMenuCanvas active=False pos=(0.00, 0.00, 0.00) scale=(0.00, 0.00, 0.00) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster,TrackedDeviceGraphicRaycaster,UIManager,NeuroPhobiaMenuBridge
+OBJECT EventSystem active=True pos=(-1.13, 0.88, -5.44) scale=(1.00, 1.00, 1.00) components=Transform,EventSystem,XRUIInputModule
+OBJECT XR Origin (XR Rig) active=True pos=(-0.03, 0.00, 2.63) scale=(1.00, 1.00, 1.00) components=Transform,XROrigin,CharacterController,InputActionManager,XRInputModalityManager,XRGazeAssistance
+OBJECT Main Camera active=True pos=(-0.03, 1.36, 2.63) scale=(1.00, 1.00, 1.00) components=Transform,Camera,AudioListener,TrackedPoseDriver,UniversalAdditionalCameraData
+BROKEN_REF Climb/ClimbProvider/m_ProvidersToDisable.Array.data[1]
+OBJECT XR Device Simulator active=False pos=(-3.27, 0.00, 57.06) scale=(1.00, 1.00, 1.00) components=Transform,XRDeviceSimulator,SimulatedDeviceLifecycleManager,SimulatedHandExpressionManager
+OBJECT NeuroPhobiaManagers active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,FastAPIClient,SessionManager,GameStateManager,LevelManager
+OBJECT NP_MainMenu_Moderno active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,NeuroPhobiaMainMenuModern
+OBJECT NP_UI_Menu_Moderno active=True pos=(320.00, 240.00, 0.00) scale=(0.49, 0.49, 0.49) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/BenchDinning.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Interactors/Ray Interactor.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Wardrobe.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/WallWindow4m.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)LaunchTable_vase3.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/UI Sample.prefab
+BROKEN_REF Fill Area Background/Image/m_Sprite
+BROKEN_REF Template/Image/m_Sprite
+BROKEN_REF Handle/Image/m_Sprite
+BROKEN_REF Background/Image/m_Sprite
+BROKEN_REF Handle Visual/Image/m_Sprite
+BROKEN_REF Background/Image/m_Sprite
+BROKEN_REF Handle Visual/Image/m_Sprite
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/SofaFootRest.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Drawer3.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Climb/Climb Sample.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Interactables/Cube.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/WallCornerInner.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Interactables/Cylinder.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Teleportation Environment.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Stove.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)MirrorLight.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Toilet.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Fridge.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Climb/ClimbTeleportReticle.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/BedDouble.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Teleport/Climb Teleport Arrow.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Teleport/Teleport Area.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Mirror2.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)RoomLight.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Lights/LampSmall.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Interactables/Blaser-Long.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)CoatHanger.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/Climb/Single Floor Ladder.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Interactors/Direct Interactor.prefab
+ASSET Assets/Scenes/Nivel5.unity
+OBJECT Directional Light active=False pos=(55.90, 2.20, 33.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT XR Origin (XR Rig) active=False pos=(0.00, 0.00, -7.80) scale=(3.35, 3.35, 3.35) components=Transform,XROrigin,CharacterController,InputActionManager,XRInputModalityManager,XRGazeAssistance
+OBJECT Main Camera active=False pos=(0.00, 4.56, -7.80) scale=(3.35, 3.35, 3.35) components=Transform,Camera,AudioListener,TrackedPoseDriver,UniversalAdditionalCameraData
+OBJECT XR Device Simulator active=False pos=(0.81, 0.00, -6.59) scale=(1.00, 1.00, 1.00) components=Transform,XRDeviceSimulator,SimulatedDeviceLifecycleManager,SimulatedHandExpressionManager
+OBJECT cubitosuwu active=False pos=(-34.91, 1.71, -11.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT EventSystem active=True pos=(2.13, 1.28, -7.94) scale=(1.00, 1.00, 1.00) components=Transform,EventSystem,XRUIInputModule
+OBJECT Table_01 active=False pos=(-1.75, 0.01, -5.86) scale=(1.56, 1.56, 1.56) components=Transform
+OBJECT Chair_01 active=False pos=(-1.63, 0.21, -10.22) scale=(5.54, 1.85, 1.85) components=Transform
+OBJECT bathroomFloor active=False pos=(-4.61, 0.01, -5.53) scale=(755.30, 1037.00, 816.42) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT bathroomFloor (1) active=False pos=(2.93, 0.01, -5.53) scale=(755.30, 1037.00, 816.42) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT bathroomFloor (2) active=False pos=(2.93, 0.01, -13.02) scale=(755.30, 1037.00, 693.00) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT bathroomFloor (3) active=False pos=(-4.61, 0.01, -13.02) scale=(755.30, 1037.00, 693.00) components=Transform,MeshFilter,MeshRenderer,BoxCollider
+OBJECT 3 active=False pos=(-0.49, 1.74, -6.06) scale=(1.75, 1.75, 1.75) components=Transform
+OBJECT frasco active=False pos=(-1.68, 1.81, -6.38) scale=(0.24, 0.19, 0.24) components=Transform
+OBJECT Old House scene active=False pos=(-8.49, 0.09, -8.50) scale=(2.66, 2.66, 2.66) components=Transform
+OBJECT Door active=False pos=(6.17, 0.17, -8.51) scale=(281.40, 102.00, 270.40) components=Transform,MeshFilter,MeshRenderer
+OBJECT Grass 02 active=False pos=(21.36, 0.08, -5.80) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT LevelManagers active=False pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,LevelBootstrap,MetricsCollector,AdaptiveCommandPoller
+OBJECT Nivel5_AutoSetup active=False pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Level5DomesticTaskManager,MetricsCollector
+OBJECT TASK_LAMP active=False pos=(-3.00, 1.00, 3.00) scale=(0.70, 1.20, 0.70) components=Transform,MeshFilter,BoxCollider,MeshRenderer,SimpleTaskInteractable,Level5TaskObject,Level5SimpleInteractable
+OBJECT TASK_DOOR active=False pos=(-1.00, 1.00, 3.00) scale=(0.70, 1.20, 0.70) components=Transform,MeshFilter,BoxCollider,MeshRenderer,SimpleTaskInteractable,Level5TaskObject,Level5SimpleInteractable
+OBJECT TASK_FRIDGE active=False pos=(1.00, 1.00, 3.00) scale=(0.70, 1.20, 0.70) components=Transform,MeshFilter,BoxCollider,MeshRenderer,SimpleTaskInteractable,Level5TaskObject,Level5SimpleInteractable
+OBJECT TASK_WINDOW active=False pos=(3.00, 1.00, 3.00) scale=(0.70, 1.20, 0.70) components=Transform,MeshFilter,BoxCollider,MeshRenderer,SimpleTaskInteractable,Level5TaskObject,Level5SimpleInteractable
+OBJECT CanvasHUD_Nivel5 active=False pos=(0.00, 2.10, 2.40) scale=(0.01, 0.01, 0.01) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster,Level5HUD
+OBJECT TaskManager active=False pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,TaskManager
+OBJECT CaveSpider_Nivel5_FreeRoam_1 active=False pos=(-4.00, 0.25, 1.50) scale=(0.30, 0.30, 0.30) components=Transform,MeshFilter,MeshRenderer,AranaController,BoxCollider,Level5SpiderRoam
+OBJECT CaveSpider_Nivel5_FreeRoam_2 active=False pos=(-2.00, 0.25, 3.50) scale=(0.30, 0.30, 0.30) components=Transform,MeshFilter,MeshRenderer,AranaController,BoxCollider,Level5SpiderRoam
+OBJECT CaveSpider_Nivel5_FreeRoam_3 active=False pos=(0.00, 0.25, 1.50) scale=(0.30, 0.30, 0.30) components=Transform,MeshFilter,MeshRenderer,AranaController,BoxCollider,Level5SpiderRoam
+OBJECT CaveSpider_Nivel5_FreeRoam_4 active=False pos=(2.00, 0.25, 3.50) scale=(0.30, 0.30, 0.30) components=Transform,MeshFilter,MeshRenderer,AranaController,BoxCollider,Level5SpiderRoam
+OBJECT CaveSpider_Nivel5_FreeRoam_5 active=False pos=(4.00, 0.25, 1.50) scale=(0.30, 0.30, 0.30) components=Transform,MeshFilter,MeshRenderer,AranaController,BoxCollider,Level5SpiderRoam
+OBJECT NP_LEVEL5_FINAL active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform
+OBJECT NP_Spider_Level5_A active=True pos=(-24.00, 0.06, -10.00) scale=(1.00, 1.00, 1.00) components=Transform,BoxCollider,NPNaturalSpiderPatrol
+OBJECT NP_Spider_Level5_B active=True pos=(14.00, 0.06, -9.00) scale=(1.00, 1.00, 1.00) components=Transform,BoxCollider,NPNaturalSpiderPatrol
+OBJECT NP_Spider_Level5_Central active=True pos=(-4.00, 0.06, 15.00) scale=(1.00, 1.00, 1.00) components=Transform,BoxCollider,NPNaturalSpiderPatrol
+OBJECT L5_Orb_1 active=True pos=(-21.00, 0.75, -12.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,NPOrbPulse,UniversalAdditionalLightData
+OBJECT L5_Orb_2 active=True pos=(-18.00, 0.75, 12.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,NPOrbPulse,UniversalAdditionalLightData
+OBJECT L5_Orb_3 active=True pos=(10.00, 0.75, 15.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,NPOrbPulse,UniversalAdditionalLightData
+OBJECT L5_Orb_4 active=True pos=(22.00, 0.75, 6.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,NPOrbPulse,UniversalAdditionalLightData
+OBJECT L5_FinalZone active=True pos=(0.00, 0.04, 18.50) scale=(6.00, 0.03, 6.00) components=Transform,MeshFilter,MeshRenderer,NPOrbPulse
+OBJECT NP_Level5_HUD active=True pos=(320.00, 240.00, 0.00) scale=(0.38, 0.38, 0.38) components=RectTransform,Canvas,CanvasScaler,GraphicRaycaster,TrackedDeviceGraphicRaycaster,NPFixedCanvasCameraBinder
+OBJECT NP_Level5_Controller active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,NPLevel5Controller
+OBJECT LuzFabrica_1 active=True pos=(-22.00, 5.30, -15.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_2 active=True pos=(-8.00, 5.30, -15.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_3 active=True pos=(8.00, 5.30, -15.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_4 active=True pos=(22.00, 5.30, -15.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_5 active=True pos=(-22.00, 5.30, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_6 active=True pos=(-8.00, 5.30, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_7 active=True pos=(8.00, 5.30, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_8 active=True pos=(22.00, 5.30, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_9 active=True pos=(-22.00, 5.30, 15.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_10 active=True pos=(-8.00, 5.30, 15.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_11 active=True pos=(8.00, 5.30, 15.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT LuzFabrica_12 active=True pos=(22.00, 5.30, 15.00) scale=(1.00, 1.00, 1.00) components=Transform,Light,UniversalAdditionalLightData
+OBJECT NP_DesktopPlayer_Normalizado active=True pos=(0.00, 0.00, -7.80) scale=(1.00, 1.00, 1.00) components=Transform,CharacterController,NeuroPhobiaDesktopController
+OBJECT DesktopCamera active=True pos=(0.00, 1.65, -7.80) scale=(1.00, 1.00, 1.00) components=Transform,Camera,AudioListener
+OBJECT NP_Seleccion_Modo_Control active=True pos=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) components=Transform,NeuroPhobiaControlModeSelector
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)BedsideLight.prefab
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/DemoSceneAssets/Prefabs/GazeActivationZone.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/Wall3m.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Storage2.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Furniture/ShelfWallSmall.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Drawer2.prefab
+ASSET Assets/nappin/House Props Softpack/SampleScene.unity
+MISSING_SCRIPT Camera count=1
+MISSING_SCRIPT PP count=1
+ASSET Assets/Samples/XR Interaction Toolkit/3.3.1/Starter Assets/Prefabs/Controllers/XR Controller Right.prefab
+ASSET Assets/UnityTechnologies/Basic Asset Pack Interior/Prefabs/Walls/WallDoor2m.prefab
+ASSET Assets/nappin/House Props Softpack/Prefabs/(Prb)Container2.prefab

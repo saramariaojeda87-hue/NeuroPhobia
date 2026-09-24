@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-09-18 21:10:56Z" end-time="2026-09-18 21:11:19Z" duration="22,3282088">
+  <test-suite type="TestSuite" id="1013" name="ProyectoFinal" fullname="ProyectoFinal" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-09-18 21:10:56Z" end-time="2026-09-18 21:11:19Z" duration="22.328209" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1009" name="NeuroPhobia.PlayMode.Tests.dll" fullname="C:/NeuroPhobia/Library/ScriptAssemblies/NeuroPhobia.PlayMode.Tests.dll" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-09-18 21:10:56Z" end-time="2026-09-18 21:11:19Z" duration="22.303927" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="9868" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="FinalReviewSmokeTests" fullname="FinalReviewSmokeTests" classname="FinalReviewSmokeTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-09-18 21:10:56Z" end-time="2026-09-18 21:11:19Z" duration="22.299107" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1008" name="DomesticTasksSaveReportLocally" fullname="FinalReviewSmokeTests.DomesticTasksSaveReportLocally" methodname="DomesticTasksSaveReportLocally" classname="FinalReviewSmokeTests" runstate="Runnable" seed="414191133" result="Passed" start-time="2026-09-18 21:10:56Z" end-time="2026-09-18 21:11:02Z" duration="5.737681" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[NeuroPhobia: sesion iniciada 81ec2c01-5d8b-4502-a955-e1cd8496ea69
+[NeuroPhobia XR] Escena cargada: Nivel5
+NeuroPhobia: reporte guardado en C:/Users/USUARIO/AppData/LocalLow/DefaultCompany/ProyectoFinal\session_81ec2c01-5d8b-4502-a955-e1cd8496ea69.json
+NeuroPhobia: reporte guardado en C:/Users/USUARIO/AppData/LocalLow/DefaultCompany/ProyectoFinal\session_81ec2c01-5d8b-4502-a955-e1cd8496ea69.json
+NeuroPhobia: sesion finalizada.
+]]></output>
+        </test-case>
+        <test-case id="1002" name="MainMenuLoads" fullname="FinalReviewSmokeTests.MainMenuLoads" methodname="MainMenuLoads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="1224317137" result="Passed" start-time="2026-09-18 21:11:02Z" end-time="2026-09-18 21:11:03Z" duration="1.496933" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: MainMenu
+]]></output>
+        </test-case>
+        <test-case id="1003" name="Nivel1Loads" fullname="FinalReviewSmokeTests.Nivel1Loads" methodname="Nivel1Loads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="2060724123" result="Passed" start-time="2026-09-18 21:11:03Z" end-time="2026-09-18 21:11:09Z" duration="5.901337" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: Nivel1
+]]></output>
+        </test-case>
+        <test-case id="1004" name="Nivel2Loads" fullname="FinalReviewSmokeTests.Nivel2Loads" methodname="Nivel2Loads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="471921283" result="Passed" start-time="2026-09-18 21:11:09Z" end-time="2026-09-18 21:11:12Z" duration="2.179443" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: Nivel2
+]]></output>
+        </test-case>
+        <test-case id="1005" name="Nivel3Loads" fullname="FinalReviewSmokeTests.Nivel3Loads" methodname="Nivel3Loads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="1803377206" result="Passed" start-time="2026-09-18 21:11:12Z" end-time="2026-09-18 21:11:13Z" duration="1.892654" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: Nivel3
+]]></output>
+        </test-case>
+        <test-case id="1006" name="Nivel4Loads" fullname="FinalReviewSmokeTests.Nivel4Loads" methodname="Nivel4Loads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="942039714" result="Passed" start-time="2026-09-18 21:11:13Z" end-time="2026-09-18 21:11:16Z" duration="2.750112" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: Nivel4
+]]></output>
+        </test-case>
+        <test-case id="1007" name="Nivel5Loads" fullname="FinalReviewSmokeTests.Nivel5Loads" methodname="Nivel5Loads" classname="FinalReviewSmokeTests" runstate="Runnable" seed="2116763812" result="Passed" start-time="2026-09-18 21:11:16Z" end-time="2026-09-18 21:11:19Z" duration="2.297994" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: Nivel5
+Saving results to: C:/Users/USUARIO/AppData/LocalLow/DefaultCompany/ProyectoFinal\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

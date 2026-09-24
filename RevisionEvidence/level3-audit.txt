@@ -1,0 +1,38 @@
+AUDITORIA FINAL NIVEL3 (2026-09-21)
+
+ESCENA: Assets/Scenes/Nivel3.unity
+VERSION EDITOR: Unity 6000.3.7f1
+
+ARAÑAS
+- Araña con lógica: NP_WolfSpider_Nivel3_Patrol (1).
+- Estímulos visuales estáticos: Arana_Estimulo_1 y Arana_Estimulo_2 (2).
+- Total visible objetivo: 3.
+- Los estímulos no tienen MonoBehaviour, Animator ni Collider; no generan lógica ni spawns.
+- Araña principal alineada al recorrido: (-1.50, 0.18, 5.00).
+
+PATRULLA Y CHECKPOINTS
+- Level3SpiderPatrolV2, moveSpeed 0.13, ruta A (-2.20,0.18,5.00) a B (-0.80,0.18,5.00).
+- Ruta corta, sin persecución, con límites maxRouteDistanceFromSpawn 4 m y maxVerticalDeviation 0.8 m.
+- FinalBasementCheckpoints referencia la misma araña principal.
+- CP1 usa límite horizontal 3 m; CP2 usa límite horizontal 1 m.
+- Calm V2 referencia la misma araña y patrulla.
+
+ARQUITECTURA, DECORACIÓN Y COLISIONES
+- Se desactivaron residuos Mega/TuberiaTecho/MarcaPiso fuera del volumen jugable; los assets permanecen en el proyecto.
+- Se conservaron barriles, cajas, estantería, tuberías y lámparas dentro del sótano.
+- Se añadieron BoxCollider ligeros a paredes, columnas/pilares y props grandes que carecían de collider.
+- CharacterController NP_DesktopPlayer_Normalizado: altura 1.8 m, radio 0.25 m, centro Y 0.9 m.
+- Renderers de la araña principal y estímulos apoyados con base en Y≈0.18 m.
+
+CALMA, HUD E ILUMINACIÓN
+- Level3AdaptiveCalmV2 conserva pausa temporal de patrulla, overlay de respiración, audio y reanudación.
+- HUD específico y FinalBasementCheckpoints conservados; no se añadieron textos de diagnóstico permanentes.
+- Luces no direccionales fuera del sótano desactivadas; quedan 7 luces activas en la auditoría.
+- Una cámara activa y un AudioListener activo.
+
+VALIDACIÓN
+- Missing scripts: 0.
+- `Logs/Level3-Apply2.log`: aplicación por API de editor completada, código 0.
+- `Logs/Level3-Audit-Final3.log`: escena guardada, 3 arañas visibles objetivo, 1 patrulla, referencias coherentes, Missing_TOTAL 0.
+- No se ejecutó build completa.
+- Pendiente: revisión visual manual y prueba Play Mode para confirmar que ningún prop invade la ruta desde todos los ángulos.

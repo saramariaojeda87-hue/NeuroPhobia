@@ -1,0 +1,6 @@
+﻿{
+  "name": "NeuroPhobia.PlayMode.Tests",
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

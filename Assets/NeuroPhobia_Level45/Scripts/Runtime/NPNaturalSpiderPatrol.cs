@@ -38,6 +38,8 @@ namespace NeuroPhobia.Level45
         private Vector3 visualBasePosition;
         private Quaternion visualBaseRotation;
         private Animator[] childAnimators;
+        private Renderer[] childRenderers;
+        private readonly RaycastHit[] groundHits = new RaycastHit[32];
 
         private void Awake()
         {
@@ -163,6 +165,7 @@ namespace NeuroPhobia.Level45
 
         private void PrepareObject()
         {
+            childRenderers = GetComponentsInChildren<Renderer>(true);
             Rigidbody rigidbodyComponent = GetComponent<Rigidbody>();
             if (rigidbodyComponent != null)
             {
@@ -220,9 +223,9 @@ namespace NeuroPhobia.Level45
         private void EnsureVisible()
         {
             foreach (Renderer rendererComponent in
-                     GetComponentsInChildren<Renderer>(true))
+                     childRenderers)
             {
-                rendererComponent.enabled = true;
+                if (rendererComponent) rendererComponent.enabled = true;
             }
         }
 
@@ -247,15 +250,15 @@ namespace NeuroPhobia.Level45
         {
             Vector3 origin = transform.position + Vector3.up * rayHeight;
 
-            RaycastHit[] hits = Physics.RaycastAll(
-                origin,
-                Vector3.down,
-                rayDistance,
-                groundMask,
-                QueryTriggerInteraction.Ignore);
-
-            foreach (RaycastHit hit in hits.OrderBy(candidate => candidate.distance))
+            int count = Physics.RaycastNonAlloc(origin, Vector3.down, groundHits, rayDistance, groundMask, QueryTriggerInteraction.Ignore);
+            // Preserve nearest-valid-hit behavior even in unusually dense geometry.
+            RaycastHit[] hits = count == groundHits.Length ? Physics.RaycastAll(origin, Vector3.down, rayDistance, groundMask, QueryTriggerInteraction.Ignore) : groundHits;
+            if (hits != groundHits) count = hits.Length;
+            int nearest = -1;
+            float nearestDistance = float.PositiveInfinity;
+            for (int i = 0; i < count; i++)
             {
+                RaycastHit hit = hits[i];
                 if (hit.collider == null)
                 {
                     continue;
@@ -274,8 +277,12 @@ namespace NeuroPhobia.Level45
                     continue;
                 }
 
+                if (hit.distance < nearestDistance) { nearest = i; nearestDistance = hit.distance; }
+            }
+            if (nearest >= 0)
+            {
                 Vector3 position = transform.position;
-                position.y = hit.point.y + groundOffset;
+                position.y = hits[nearest].point.y + groundOffset;
                 transform.position = position;
                 stableGroundY = position.y;
                 return;

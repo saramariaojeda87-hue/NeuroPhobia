@@ -73,9 +73,17 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
         xrSubsystemsStarted = AreXRSubsystemsRunning();
     }
 
+    public Camera ActiveGameplayCamera => activeGameplayCamera;
+    private static readonly List<UnityEngine.XR.InputDevice> SelectionDevices = new List<UnityEngine.XR.InputDevice>();
+
     private void Start()
     {
         started = true;
+        Debug.Log("[NeuroPhobia XR] Escena cargada: " + gameObject.scene.name);
+#if UNITY_ANDROID && !UNITY_EDITOR
+        SelectVirtualReality();
+        return;
+#endif
 
         if (askEveryTimeSceneStarts)
         {
@@ -89,6 +97,9 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
 
     private void OnEnable()
     {
+#if UNITY_ANDROID && !UNITY_EDITOR
+        return;
+#endif
         if (Application.isPlaying && started && askEveryTimeSceneStarts)
         {
             ShowSelector();
@@ -97,6 +108,9 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
 
     private void Update()
     {
+#if UNITY_ANDROID && !UNITY_EDITOR
+        return;
+#endif
         if (!selectionMade)
         {
             HandleSelectionInput();
@@ -111,6 +125,10 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
 
     public void ShowSelector()
     {
+#if UNITY_ANDROID && !UNITY_EDITOR
+        SelectVirtualReality();
+        return;
+#endif
         ResolveSceneObjects();
         PrepareNeutralState();
 
@@ -134,6 +152,10 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
 
     public void SelectComputer()
     {
+#if UNITY_ANDROID && !UNITY_EDITOR
+        Debug.LogError("[NeuroPhobia XR] Quest requiere una cámara XR; modo escritorio rechazado.");
+        return;
+#endif
         if (selectionMade)
         {
             return;
@@ -221,6 +243,7 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
 
         if (manager == null)
         {
+            Debug.LogError("[NeuroPhobia XR] Falta XRManagerSettings; inicialización cancelada.");
             SetStatus(
                 "No se encontró la configuración de realidad virtual. " +
                 "Puedes continuar en modo COMPUTADOR.");
@@ -229,6 +252,7 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
 
         xrInitializationInProgress = true;
         computerRequestedDuringXRInitialization = false;
+        Debug.Log("[NeuroPhobia XR] Inicio XR solicitado; plataforma=" + Application.platform);
         SetStatus("Inicializando realidad virtual...");
 
         if (manager.activeLoader == null)
@@ -245,15 +269,18 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
 
         if (manager.activeLoader == null)
         {
+            Debug.LogError("[NeuroPhobia XR] Falló InitializeLoader: no hay loader activo.");
             SetStatus(
                 "No se detectó un runtime o dispositivo de realidad " +
                 "virtual. Puedes elegir COMPUTADOR.");
             yield break;
         }
 
+        Debug.Log("[NeuroPhobia XR] Loader activo: " + manager.activeLoader.name);
         if (!xrSubsystemsStarted && !AreXRSubsystemsRunning())
         {
             manager.StartSubsystems();
+            Debug.Log("[NeuroPhobia XR] StartSubsystems ejecutado.");
             xrSubsystemsStarted = true;
         }
         else
@@ -290,6 +317,7 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
         SetAudioListenerState(xrOrigin, xrCamera, true);
 
         activeGameplayCamera = xrCamera;
+        Debug.Log("[NeuroPhobia XR] Cámara XR activa: " + xrCamera.name + "; display running=" + AreXRSubsystemsRunning());
         CurrentMode = ControlMode.VirtualReality;
 
         if (desktopPlayer != null)
@@ -407,6 +435,14 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
     private void FinishSelection()
     {
         selectionMade = true;
+        foreach (var listener in FindObjectsByType<AudioListener>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+            listener.enabled = activeGameplayCamera && listener.gameObject == activeGameplayCamera.gameObject;
+        foreach (var camera in FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+        {
+            camera.enabled = camera == activeGameplayCamera;
+            if (camera != activeGameplayCamera && camera.CompareTag("MainCamera")) camera.tag = "Untagged";
+        }
+        if (activeGameplayCamera) activeGameplayCamera.tag = "MainCamera";
 
         if (selectorRoot != null)
         {
@@ -513,7 +549,7 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
         scaler.uiScaleMode =
             CanvasScaler.ScaleMode.ScaleWithScreenSize;
         scaler.referenceResolution =
-            new Vector2(1280f, 720f);
+            new Vector2(1920f, 1080f);
         scaler.screenMatchMode =
             CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
         scaler.matchWidthOrHeight = 0.5f;
@@ -732,7 +768,7 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
             statusText.text = message;
         }
 
-        Debug.LogWarning("NeuroPhobia PC/RV: " + message);
+        Debug.Log("[NeuroPhobia XR] " + message);
     }
 
     private static GameObject FindBestDesktopPlayer(Scene scene)
@@ -977,8 +1013,8 @@ public sealed class NeuroPhobiaControlModeSelector : MonoBehaviour
 
     private static bool ReadXRSelectionPressed()
     {
-        List<UnityEngine.XR.InputDevice> devices =
-            new List<UnityEngine.XR.InputDevice>();
+        List<UnityEngine.XR.InputDevice> devices = SelectionDevices;
+        devices.Clear();
 
         InputDevices.GetDevicesAtXRNode(XRNode.RightHand, devices);
 

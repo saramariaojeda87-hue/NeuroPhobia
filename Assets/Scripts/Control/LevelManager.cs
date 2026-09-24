@@ -17,11 +17,13 @@ public class LevelManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
     }
 
+    public static string ResolveLevelScene(int level) => "Nivel" + Mathf.Clamp(level, 1, 5);
+
     public void LoadLevel(int level)
     {
         level = Mathf.Clamp(level, 1, 5);
         if (SessionManager.Instance != null) SessionManager.Instance.CurrentLevel = level;
-        SceneManager.LoadScene($"Nivel{level}");
+        SceneManager.LoadScene(ResolveLevelScene(level));
     }
 
     public void UnlockNextLevel()

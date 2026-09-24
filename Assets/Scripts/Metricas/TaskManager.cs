@@ -16,7 +16,7 @@ public class TaskManager : MonoBehaviour
 
     public void CompleteTask(string taskId)
     {
-        if (completedTasks.Contains(taskId)) return;
+        if (string.IsNullOrEmpty(taskId) || !requiredTasks.Contains(taskId) || completedTasks.Contains(taskId)) return;
         completedTasks.Add(taskId);
         if (metricsCollector != null) metricsCollector.RegisterTaskCompletion(taskId);
 

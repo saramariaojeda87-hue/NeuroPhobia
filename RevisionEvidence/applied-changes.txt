@@ -1,0 +1,36 @@
+Carpeta anidada movida con AssetDatabase.MoveAsset a Assets/LegacyOrbTools; sin eliminación.
+XR Standalone: inicio automático=False; loaders=OpenXRLoader
+XR Android: inicio automático=True; loaders=OpenXRLoader
+Escena guardada mediante API: Assets/Scenes/MainMenu.unity
+Nivel1: grupo cubitosuwu desactivado, conservado.
+Escena guardada mediante API: Assets/Scenes/Nivel1.unity
+Nivel2: bosque conservado; araña inmóvil; inicio a 10m; exclusión 8m; mirada continua 30s.
+Nivel2: sombras de relleno desactivadas en Luz_Farol_1
+Nivel2: sombras de relleno desactivadas en Luz_Farol_7
+Nivel2: sombras de relleno desactivadas en Luz_Farol_3
+Nivel2: sombras de relleno desactivadas en Luz_Farol_8
+Nivel2: sombras de relleno desactivadas en Luz_Farol_2
+Nivel2: sombras de relleno desactivadas en Luz_Farol_6
+Nivel2: sombras de relleno desactivadas en Luz_Farol_4
+Nivel2: sombras de relleno desactivadas en Luz_Farol_5
+Nivel2: recolector redundante desactivado LevelManagers
+Escena guardada mediante API: Assets/Scenes/Nivel2.unity
+Nivel3: CP1 3m / CP2 1m; una sola patrulla; luces industriales redundantes desactivadas.
+Nivel3: sombras de relleno desactivadas en Emergencia_Roja_1
+Nivel3: sombras de relleno desactivadas en Emergencia_Roja_2
+Nivel3: sombras de relleno desactivadas en Emergencia_Roja_4
+Nivel3: sombras de relleno desactivadas en Emergencia_Roja_3
+Nivel3: sombras de relleno desactivadas en Luz_Fria_1
+Nivel3: sombras de relleno desactivadas en Luz_Fria_3
+Nivel3: sombras de relleno desactivadas en Luz_Fria_4
+Nivel3: sombras de relleno desactivadas en Luz_Fria_2
+Nivel3: sombras de relleno desactivadas en Luz_Fria_6
+Nivel3: sombras de relleno desactivadas en Luz_Fria_5
+Nivel3: sombras de relleno desactivadas en Luz_Lateral_2
+Nivel3: sombras de relleno desactivadas en Luz_Lateral_1
+Nivel3: recolector redundante desactivado Nivel3_AutoSetup
+Escena guardada mediante API: Assets/Scenes/Nivel3.unity
+Nivel4: casa/escalera/orbes desactivados; laboratorio con mesa, terrario y contacto PC/RV.
+Escena guardada mediante API: Assets/Scenes/Nivel4.unity
+Nivel5: fábrica/orbes desactivados; apartamento con sala, cocina, cuarto y baño; cuatro tareas; 1–5 arañas.
+Escena guardada mediante API: Assets/Scenes/Nivel5.unity

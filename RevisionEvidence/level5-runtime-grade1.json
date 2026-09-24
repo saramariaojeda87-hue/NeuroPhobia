@@ -1,0 +1,28 @@
+{
+    "sessionId": "7f7d3c20-a076-4f13-8a65-f021a7ba1de0",
+    "phobiaGrade": 1,
+    "activeSpiderCount": 1,
+    "totalDuration": 0.0,
+    "levelMetrics": [
+        {
+            "level": 5,
+            "gazeTimeOnSpider": 0.0,
+            "avoidanceAttempts": 0,
+            "headMovementFrequency": 0.0,
+            "proximityMin": -1.0,
+            "taskCompletions": [
+                "TASK_LAMP",
+                "TASK_DOOR",
+                "TASK_FRIDGE",
+                "TASK_WINDOW"
+            ],
+            "breathingActivations": 0,
+            "levelPassed": true,
+            "sessionDuration": 0.0,
+            "levelAttempts": 0,
+            "handWithdrawals": 0,
+            "handContactDuration": 0.0
+        }
+    ],
+    "timestamp": "2026-09-24T00:01:36.0187478Z"
+}

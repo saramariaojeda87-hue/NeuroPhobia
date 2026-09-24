@@ -31,9 +31,15 @@ public sealed class Level1SequentialGazeFlow : MonoBehaviour
     [SerializeField] private string nextSceneName = "Nivel2";
     [SerializeField] private bool pauseGameplayDuringCompletion = true;
 
+    private readonly Dictionary<GameObject, Vector3> cardTargets = new Dictionary<GameObject, Vector3>();
     private int currentCardIndex;
     private float gazeTimer;
     private float lastValidLookTime = float.NegativeInfinity;
+    private NeuroPhobiaControlModeSelector selector;
+    private Camera[] sceneCameras;
+    private int shownCard = -1, shownTotal = -1, shownTenths = -1, shownSeconds = -1;
+    private bool shownLooking;
+    private float nextUI;
     private bool sequenceFinished;
     private bool completionStarted;
     private float previousTimeScale = 1f;
@@ -45,6 +51,8 @@ public sealed class Level1SequentialGazeFlow : MonoBehaviour
 
     private void Start()
     {
+        selector = FindFirstObjectByType<NeuroPhobiaControlModeSelector>();
+        sceneCameras = FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None);
         FindPlayerCamera();
         PrepareCards();
 
@@ -58,6 +66,8 @@ public sealed class Level1SequentialGazeFlow : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale == 0 || (selector && selector.CurrentMode == NeuroPhobiaControlModeSelector.ControlMode.None)) return;
+        if (selector && selector.ActiveGameplayCamera) playerCamera = selector.ActiveGameplayCamera;
         if (sequenceFinished)
         {
             return;
@@ -104,6 +114,7 @@ public sealed class Level1SequentialGazeFlow : MonoBehaviour
             .Distinct()
             .ToList();
 
+        foreach (var card in cards) cardTargets[card] = GetCardTargetPoint(card);
         currentCardIndex = 0;
         gazeTimer = 0f;
 
@@ -168,17 +179,27 @@ public sealed class Level1SequentialGazeFlow : MonoBehaviour
             Time.timeScale = 0f;
         }
 
+        var metrics = FindFirstObjectByType<MetricsCollector>();
+        if (SessionManager.Instance != null)
+        {
+            var result = metrics != null ? metrics.BuildMetrics(true) : new LevelMetrics();
+            result.level = 1; result.levelPassed = true;
+            SessionManager.Instance.AddLevelMetrics(result);
+        }
         StartCoroutine(CompletionCountdown());
     }
 
     private IEnumerator CompletionCountdown()
     {
         float remaining = completionDelaySeconds;
+        int shownRemaining = -1;
 
         while (remaining > 0f)
         {
-            if (completionText != null)
+            int seconds = Mathf.CeilToInt(remaining);
+            if (completionText != null && seconds != shownRemaining)
             {
+                shownRemaining = seconds;
                 completionText.text =
                     "¡Felicitaciones!\n\n" +
                     "Completaste el Nivel 1\n\n" +
@@ -215,7 +236,7 @@ public sealed class Level1SequentialGazeFlow : MonoBehaviour
             return false;
         }
 
-        Vector3 targetPoint = GetCardTargetPoint(card);
+        Vector3 targetPoint = cardTargets.TryGetValue(card, out var cached) ? cached : card.transform.position;
         Vector3 viewportPoint = playerCamera.WorldToViewportPoint(targetPoint);
 
         if (viewportPoint.z <= 0f)
@@ -255,17 +276,15 @@ public sealed class Level1SequentialGazeFlow : MonoBehaviour
             return;
         }
 
-        Camera[] cameras = FindObjectsByType<Camera>(
-            FindObjectsInactive.Include,
-            FindObjectsSortMode.None);
-
-        playerCamera = cameras.FirstOrDefault(cameraComponent =>
-            cameraComponent != null &&
-            cameraComponent.isActiveAndEnabled);
+        playerCamera = null;
+        foreach (var candidate in sceneCameras)
+            if (candidate && candidate.isActiveAndEnabled) { playerCamera = candidate; break; }
     }
 
     private void UpdateProgressUI(bool isLooking)
     {
+        if (Time.unscaledTime < nextUI) return;
+        nextUI = Time.unscaledTime + .1f;
         int totalCards = cards != null ? cards.Count : 0;
         int visibleNumber = totalCards == 0
             ? 0
@@ -284,6 +303,10 @@ public sealed class Level1SequentialGazeFlow : MonoBehaviour
         {
             return;
         }
+
+        int tenths = Mathf.RoundToInt(gazeTimer * 10), seconds = Mathf.RoundToInt(secondsPerCard);
+        if (shownCard == visibleNumber && shownTotal == totalCards && shownTenths == tenths && shownSeconds == seconds && shownLooking == isLooking) return;
+        shownCard = visibleNumber; shownTotal = totalCards; shownTenths = tenths; shownSeconds = seconds; shownLooking = isLooking;
 
         if (totalCards == 0)
         {

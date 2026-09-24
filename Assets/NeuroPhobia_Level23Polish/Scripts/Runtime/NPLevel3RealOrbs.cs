@@ -21,9 +21,11 @@ public class NPLevel3RealOrbs : MonoBehaviour
     TMP_Text messageText;
     Image progressFill;
     Canvas hud;
+    Transform[] sceneObjects;
 
     void Start()
     {
+        sceneObjects = FindObjectsByType<Transform>(FindObjectsInactive.Include, FindObjectsSortMode.None);
         ResolvePlayers();
         if (orb1) orb1.SetActive(true);
         if (orb2) orb2.SetActive(false);
@@ -34,8 +36,6 @@ public class NPLevel3RealOrbs : MonoBehaviour
     void Update()
     {
         if (done) return;
-        ResolvePlayers();
-
         Transform p = ActivePlayer();
         if (p == null) return;
 
@@ -71,15 +71,21 @@ public class NPLevel3RealOrbs : MonoBehaviour
     {
         if (!desktopPlayer)
         {
-            desktopPlayer = GameObject.Find("NP_DesktopPlayer_Normalizado");
-            if (!desktopPlayer) desktopPlayer = GameObject.Find("NP_DesktopPlayer_Niveles45");
+            desktopPlayer = FindCached("NP_DesktopPlayer_Normalizado");
+            if (!desktopPlayer) desktopPlayer = FindCached("NP_DesktopPlayer_Niveles45");
         }
 
         if (!xrOrigin)
         {
-            xrOrigin = GameObject.Find("XR Origin (XR Rig)");
-            if (!xrOrigin) xrOrigin = GameObject.Find("XR Origin");
+            xrOrigin = FindCached("XR Origin (XR Rig)");
+            if (!xrOrigin) xrOrigin = FindCached("XR Origin");
         }
+    }
+
+    GameObject FindCached(string name)
+    {
+        foreach (var item in sceneObjects) if (item && item.name == name) return item.gameObject;
+        return null;
     }
 
     Transform ActivePlayer()

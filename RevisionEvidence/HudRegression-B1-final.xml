@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Failed(Child)" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-09-19 06:58:18Z" end-time="2026-09-19 06:58:32Z" duration="14,1296294">
+  <test-suite type="TestSuite" id="1018" name="ProyectoFinal" fullname="ProyectoFinal" runstate="Runnable" testcasecount="11" result="Failed" site="Child" start-time="2026-09-19 06:58:18Z" end-time="2026-09-19 06:58:32Z" duration="14.129629" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1014" name="NeuroPhobia.PlayMode.Tests.dll" fullname="C:/NeuroPhobia/Library/ScriptAssemblies/NeuroPhobia.PlayMode.Tests.dll" runstate="Runnable" testcasecount="11" result="Failed" site="Child" start-time="2026-09-19 06:58:18Z" end-time="2026-09-19 06:58:32Z" duration="14.084977" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="23392" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1001" name="FinalReviewHudTests" fullname="FinalReviewHudTests" classname="FinalReviewHudTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-09-19 06:58:18Z" end-time="2026-09-19 06:58:32Z" duration="14.077290" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1004" name="OffCenterMenuButtonRemainsReachableByGaze" fullname="FinalReviewHudTests.OffCenterMenuButtonRemainsReachableByGaze" methodname="OffCenterMenuButtonRemainsReachableByGaze" classname="FinalReviewHudTests" runstate="Runnable" seed="230726337" result="Passed" start-time="2026-09-19 06:58:18Z" end-time="2026-09-19 06:58:29Z" duration="10.921061" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: MainMenu
+]]></output>
+        </test-case>
+        <test-case id="1002" name="PCUsesOverlayAnd1920Scaler" fullname="FinalReviewHudTests.PCUsesOverlayAnd1920Scaler" methodname="PCUsesOverlayAnd1920Scaler" classname="FinalReviewHudTests" runstate="Runnable" seed="2001281222" result="Passed" start-time="2026-09-19 06:58:29Z" end-time="2026-09-19 06:58:30Z" duration="0.977856" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: MainMenu
+]]></output>
+        </test-case>
+        <test-case id="1005" name="RecenterOnlyAfterComfortThreshold" fullname="FinalReviewHudTests.RecenterOnlyAfterComfortThreshold" methodname="RecenterOnlyAfterComfortThreshold" classname="FinalReviewHudTests" runstate="Runnable" seed="529319453" result="Failed" start-time="2026-09-19 06:58:30Z" end-time="2026-09-19 06:58:31Z" duration="1.072775" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  Expected: ScreenSpaceOverlay
+  But was:  WorldSpace
+]]></message>
+            <stack-trace><![CDATA[at FinalReviewHudTests+<RecenterOnlyAfterComfortThreshold>d__10.MoveNext () [0x001c6] in C:\NeuroPhobia\Assets\Tests\PlayMode\FinalReviewHudTests.cs:86
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: MainMenu
+]]></output>
+        </test-case>
+        <test-case id="1003" name="SmallHeadRotationsDoNotRotateHud" fullname="FinalReviewHudTests.SmallHeadRotationsDoNotRotateHud" methodname="SmallHeadRotationsDoNotRotateHud" classname="FinalReviewHudTests" runstate="Runnable" seed="1691448672" result="Passed" start-time="2026-09-19 06:58:31Z" end-time="2026-09-19 06:58:32Z" duration="1.030113" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[NeuroPhobia XR] Escena cargada: MainMenu
+Saving results to: C:/Users/USUARIO/AppData/LocalLow/DefaultCompany/ProyectoFinal\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

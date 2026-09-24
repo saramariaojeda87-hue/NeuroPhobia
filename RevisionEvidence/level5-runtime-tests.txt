@@ -1,0 +1,154 @@
+Nivel5 runtime verification
+PASS Grade 1 actual spiders
+PASS Grade bounds
+PASS Old JSON compatible
+PASS TASK_LAMP ray reachable; hit=TASK_LAMP
+PASS TASK_LAMP completed
+PASS TASK_LAMP visual response
+PASS TASK_LAMP once only
+PASS TASK_DOOR ray reachable; hit=Hoja puerta
+PASS TASK_DOOR completed
+PASS TASK_DOOR visual response
+PASS TASK_DOOR once only
+PASS TASK_FRIDGE ray reachable; hit=Panel nevera
+PASS TASK_FRIDGE completed
+PASS TASK_FRIDGE visual response
+PASS TASK_FRIDGE once only
+PASS Window partial progress
+PASS Visible window progress
+PASS Window continuous reset
+PASS Window not completed early
+PASS Four tasks end session
+PASS Final tasks disabled
+PASS Spider movement disabled
+PASS UI time remains running
+PASS Desktop stopped
+PASS Final HUD title
+PASS Final HUD fits
+PASS Local JSON with unavailable backend
+PASS JSON session grade count duration
+PASS JSON level tasks result
+PASS Spiders remain stopped
+PASS Grade 2 actual spiders
+PASS Grade bounds
+PASS Old JSON compatible
+PASS TASK_LAMP ray reachable; hit=TASK_LAMP
+PASS TASK_LAMP completed
+PASS TASK_LAMP visual response
+PASS TASK_LAMP once only
+PASS TASK_DOOR ray reachable; hit=Hoja puerta
+PASS TASK_DOOR completed
+PASS TASK_DOOR visual response
+PASS TASK_DOOR once only
+PASS TASK_FRIDGE ray reachable; hit=Panel nevera
+PASS TASK_FRIDGE completed
+PASS TASK_FRIDGE visual response
+PASS TASK_FRIDGE once only
+PASS Window partial progress
+PASS Visible window progress
+PASS Window continuous reset
+PASS Window not completed early
+PASS Four tasks end session
+PASS Final tasks disabled
+PASS Spider movement disabled
+PASS UI time remains running
+PASS Desktop stopped
+PASS Final HUD title
+PASS Final HUD fits
+PASS Local JSON with unavailable backend
+PASS JSON session grade count duration
+PASS JSON level tasks result
+PASS Spiders remain stopped
+PASS Grade 3 actual spiders
+PASS Grade bounds
+PASS Old JSON compatible
+PASS TASK_LAMP ray reachable; hit=TASK_LAMP
+PASS TASK_LAMP completed
+PASS TASK_LAMP visual response
+PASS TASK_LAMP once only
+PASS TASK_DOOR ray reachable; hit=Hoja puerta
+PASS TASK_DOOR completed
+PASS TASK_DOOR visual response
+PASS TASK_DOOR once only
+PASS TASK_FRIDGE ray reachable; hit=Panel nevera
+PASS TASK_FRIDGE completed
+PASS TASK_FRIDGE visual response
+PASS TASK_FRIDGE once only
+PASS Window partial progress
+PASS Visible window progress
+PASS Window continuous reset
+PASS Window not completed early
+PASS Four tasks end session
+PASS Final tasks disabled
+PASS Spider movement disabled
+PASS UI time remains running
+PASS Desktop stopped
+PASS Final HUD title
+PASS Final HUD fits
+PASS Local JSON with unavailable backend
+PASS JSON session grade count duration
+PASS JSON level tasks result
+PASS Spiders remain stopped
+PASS Grade 4 actual spiders
+PASS Grade bounds
+PASS Old JSON compatible
+PASS TASK_LAMP ray reachable; hit=TASK_LAMP
+PASS TASK_LAMP completed
+PASS TASK_LAMP visual response
+PASS TASK_LAMP once only
+PASS TASK_DOOR ray reachable; hit=Hoja puerta
+PASS TASK_DOOR completed
+PASS TASK_DOOR visual response
+PASS TASK_DOOR once only
+PASS TASK_FRIDGE ray reachable; hit=Panel nevera
+PASS TASK_FRIDGE completed
+PASS TASK_FRIDGE visual response
+PASS TASK_FRIDGE once only
+PASS Window partial progress
+PASS Visible window progress
+PASS Window continuous reset
+PASS Window not completed early
+PASS Four tasks end session
+PASS Final tasks disabled
+PASS Spider movement disabled
+PASS UI time remains running
+PASS Desktop stopped
+PASS Final HUD title
+PASS Final HUD fits
+PASS Local JSON with unavailable backend
+PASS JSON session grade count duration
+PASS JSON level tasks result
+PASS Spiders remain stopped
+PASS Grade 5 actual spiders
+PASS Grade bounds
+PASS Old JSON compatible
+PASS TASK_LAMP ray reachable; hit=TASK_LAMP
+PASS TASK_LAMP completed
+PASS TASK_LAMP visual response
+PASS TASK_LAMP once only
+PASS TASK_DOOR ray reachable; hit=Hoja puerta
+PASS TASK_DOOR completed
+PASS TASK_DOOR visual response
+PASS TASK_DOOR once only
+PASS TASK_FRIDGE ray reachable; hit=Panel nevera
+PASS TASK_FRIDGE completed
+PASS TASK_FRIDGE visual response
+PASS TASK_FRIDGE once only
+PASS Window partial progress
+PASS Visible window progress
+PASS Window continuous reset
+PASS Window not completed early
+PASS Four tasks end session
+PASS Final tasks disabled
+PASS Spider movement disabled
+PASS UI time remains running
+PASS Desktop stopped
+PASS Final HUD title
+PASS Final HUD fits
+PASS Local JSON with unavailable backend
+PASS JSON session grade count duration
+PASS JSON level tasks result
+PASS Spiders remain stopped
+PASS Final menu button interactable
+PASS Final button returns to menu
+TOTAL PASS: 152

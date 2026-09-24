@@ -1,0 +1,31 @@
+AUDITORIA FINAL NIVEL4 (2026-09-21)
+
+ESCENA: Assets/Scenes/Nivel4.unity
+VERSION EDITOR: Unity 6000.3.7f1
+
+CASA Y ESCENARIO
+- Old House scene activo y conservado; bathroomFloor y decoración existente activos.
+- No se reemplazó la casa ni se rediseñó globalmente.
+- La carcasa de laboratorio superpuesta (Piso, Techo, Paredes y luces de techo) quedó desactivada; se conserva la mesa como Mesa_Exposicion_Terrario.
+- Se añadieron/corrigieron colliders BoxCollider para paredes, puertas, ventanas y muebles grandes activos.
+
+TERRARIO Y ARAÑA
+- NP_Laboratorio_Final permanece activo únicamente como contenedor de la exposición y sesión.
+- Terrario con base, marcos, cristales, tapa, bisagra, botón de apertura y colliders.
+- Araña principal Araña dentro del terrario; solo una variante visual activa con Animator y material existente; variantes duplicadas desactivadas.
+- Animator de la araña queda habilitado en estado IDLE (speed 0) al inicio.
+
+JUGABILIDAD
+- FinalTerrariumSession activo: Fase 1 observación, Fase 2 apertura con clic/gatillo mirando el botón, Fase 3 contacto continuo.
+- PC usa clic mantenido y target virtual frente a cámara; RV usa poses de manos XR disponibles.
+- Contacto requerido: 10 s continuos; al completar registra métricas y carga Nivel5.
+- HUD activo: texto en español `NIVEL 4 · INTERACCIÓN CONTROLADA`, estado de observación/apertura/contacto y `Contacto: X.X / 10 s`.
+- NP_Level4_Controller, HUD antiguo, AutoSetup, terrario/araña de la mecánica antigua y orbes quedaron inactivos solo en Nivel4. Orbes activos: 0.
+
+VALIDACIÓN
+- Cámara activa: 1. AudioListener activo: 1. Luces activas: 2. Colliders habilitados: 85.
+- Missing Scripts: 0.
+- `Logs/Level4-Apply2.log`: aplicación por API de editor completada con código 0.
+- `Logs/Level4-Audit-Final2.log`: referencias FinalTerrariumSession coherentes, una araña visual activa, orbes activos 0 y Missing_TOTAL 0.
+- No se ejecutó build completa.
+- Pendiente: revisión visual manual de integración casa/terrario, materiales del terrario y prueba Play Mode PC/RV del contacto.

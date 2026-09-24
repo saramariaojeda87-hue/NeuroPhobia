@@ -1,0 +1,101 @@
+NIVEL5 - AUDITORIA INICIAL DE SOLO LECTURA
+Fecha: 2026-09-23
+Estado: auditoria estatica parcial; escena aun sin modificar en este bloque.
+
+Se leyo REVISION_FINAL_CODEX.md antes de inspeccionar Nivel5.
+No se ejecutaron auditorias de otros niveles, builds, commit ni push.
+El proyecto ya tenia cambios sin commit, incluido Nivel5.unity.
+
+ESCENA ACTUAL
+- NP_Apartamento_Final activo: suelo y techo de 12 x 12, cerramiento lateral,
+  tabique central y dos vanos hacia dormitorio y bano.
+- Sala: referencias existentes a SofaDouble, TableRectangleShort y LampTall.
+- Cocina: referencias existentes a KitchenSink, Stove y Fridge.
+- Habitacion: referencia existente a BedDouble.
+- Bano: referencia existente a Toilet.
+- TASK_WINDOW ocupa la abertura sur; existen antepecho, dintel y laterales.
+- NP_LEVEL5_FINAL (fabrica/mecanicas antiguas), Old House scene,
+  Nivel5_AutoSetup, TaskManager antiguo y cubitosuwu inactivos.
+- HUD_Principal_Revision activo con FinalReviewCanvas para PC/RV.
+- Las dimensiones reales de prefabs, apoyos, solapamientos y colliders
+  requieren inspeccion con Unity; la lectura YAML no los certifica.
+
+SISTEMAS EXISTENTES
+- TaskManager exige TASK_LAMP, TASK_DOOR, TASK_FRIDGE, TASK_WINDOW.
+- FinalDomesticTask: lampara cambia Light.enabled; puerta/nevera rotan
+  movablePart; ventana requiere 5 segundos continuos y reinicia al apartar
+  la mirada. Interacciones por raycast a 3 m desde la camara seleccionada.
+- FinalReviewInput: clic PC / gatillo derecho XR.
+- SpawnManager activa los primeros Clamp(PhobiaGrade,1,5) de cinco objetos
+  existentes en Awake; no contiene Instantiate ni spawn periodico.
+- Cinco aranas pequenas distribuidas en sala, cocina, dormitorio y bano;
+  Level5SpiderRoam: radio 0.45 m, velocidad 0.08 m/s.
+- FinalSpiderObstacleGuard ya acompana al movimiento: SphereCastNonAlloc
+  y restauracion de posicion si hay obstaculo. Falta verificar geometria,
+  posiciones iniciales y comportamiento efectivo en Play Mode.
+- TaskManager registra tareas en MetricsCollector; LevelManager completa
+  Nivel5, establece SESSION_END y llama SessionManager.EndSession.
+- SessionManager guarda session_<id>.json en persistentDataPath antes de
+  intentar enviar al backend; FastAPIClient deshabilita integracion por defecto.
+
+LIMITES CONFIRMADOS EN CODIGO
+- FinalDomesticSession impone el titulo APARTAMENTO / TAREAS en runtime:
+  editar solo el texto serializado no mantiene el titulo solicitado.
+- HUD usa simbolos sin verificacion de cobertura de la fuente y no muestra
+  progreso parcial de ventana.
+- SESSION_END no detiene por si solo NeuroPhobiaDesktopController ni
+  Level5SpiderRoam. FinalDomesticSession aun procesa interacciones antes
+  de comprobar el estado final.
+- SessionReport/LevelMetrics no tienen campo de cantidad de aranas activas.
+- Conservan sessionId, PhobiaGrade, tareas, duracion, intentos, evitacion
+  y levelPassed; falta verificar el archivo producido en una sesion real.
+
+PENDIENTE
+- Respuesta sobre autorizacion de cambios minimos en scripts exclusivos de
+  Nivel5 y herramientas de auditoria, frente al alcance literal solo escena.
+- Auditoria de Unity, correcciones, compilacion, Missing Scripts y referencias.
+- Pruebas funcionales PC/RV y revision visual.
+
+ERRORES DE COMPILACION: NO VERIFICADOS EN ESTE BLOQUE.
+MISSING SCRIPTS: NO VERIFICADOS EN ESTE BLOQUE.
+
+ACTUALIZACION TRAS REINICIO - 2026-09-23
+El estado inicial anterior es historico y queda reemplazado por lo siguiente.
+
+RECUPERACION
+- Leidos REVISION_FINAL_CODEX.md y este informe; ejecutados git status y git diff --stat.
+- Runtime de tareas/HUD/final, SpawnManager y activeSpiderCount ya implementados.
+- Level5Implementation y Level5RuntimeVerification ya preparados, sin resultados completos.
+- Log anterior Level5-Apply.log: crash nativo Unity/Burst. No existian evidencias geometry/runtime finales.
+
+COMPLETADO
+- Aplicada y guardada solo Nivel5 con la herramienta existente.
+- HUD NIVEL 5 · ACTIVIDADES COTIDIANAS, cuatro tareas y ventana 0.0 / 5 s.
+- TASK_LAMP, TASK_DOOR, TASK_FRIDGE: activacion y registro unico comprobados.
+- TASK_WINDOW: progreso parcial, reinicio al apartar mirada y final a 5 s comprobados.
+- PhobiaGrade 1..5 produce 1..5 aranas activas, probado para los cinco grados.
+- Colliders solidos presentes en arquitectura/props activos; mesa/cama ajustadas.
+- Apoyo de las cinco aranas a minY=0.002; 64 muestras por ruta sin obstaculos.
+- Final 4/4: tareas, metricas, movimiento PC y aranas detenidos; UI sigue funcionando.
+- Pantalla final: titulo, texto sin overflow y boton que vuelve a MainMenu comprobados.
+- activeSpiderCount guardado en JSON local con valor igual al grado.
+- JSON antiguo sin activeSpiderCount devuelve 0, comprobado.
+- Guardado local comprobado con backend deliberadamente inaccesible en el test.
+
+VERIFICACION
+- Logs/Level5-Recovery-Apply.log: LEVEL5_APPLY_PASS, salida 0.
+- Logs/Level5-Recovery-Runtime2.log: LEVEL5_RUNTIME_PASS 152.
+- RevisionEvidence/level5-runtime-tests.txt: TOTAL PASS 152.
+- RevisionEvidence/level5-geometry-verification.txt: Missing Scripts 0.
+- RevisionEvidence/level5-runtime-grade1.json hasta grade5.json: reportes generados.
+- Errores C#: 0 en las ejecuciones de recuperacion.
+- Persisten dos warnings CS0618 preexistentes de TMP fuera de Nivel5.
+- Primera prueba: rayo al interruptor bloqueado por lampara de pie. Corregida
+  posicion de prueba a diagonal/altura 1.6 m; segunda ejecucion completa aprobada.
+
+LIMITES Y ALCANCE
+- Batchmode -nographics; Burst desactivado solo mediante argumento del proceso.
+- Interacciones y boton invocados por codigo; raycasts de alcance comprobados.
+- Pendiente partida manual PC/RV, revision visual y colisiones/accesibilidad en juego.
+- No se modificaron deliberadamente Nivel1-4, OpenXR ni Player Settings.
+- Sin builds completas, reset, checkout, commit ni push.

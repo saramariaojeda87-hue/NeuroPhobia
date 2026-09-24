@@ -1,0 +1,41 @@
+NIVEL5 IMPLEMENTATION - UNITY GEOMETRY VERIFICATION
+Date: 2026-09-23
+Missing Scripts: 0
+Critical references: valid; four tasks, five spiders, status, metrics, movable parts and lamp.
+SOLID Piso: 1 colliders
+SOLID Techo: 1 colliders
+SOLID Pared norte: 1 colliders
+SOLID Pared oeste: 1 colliders
+SOLID Pared este: 1 colliders
+SOLID Tabique habitaciones: 1 colliders
+SOLID Frente habitación: 1 colliders
+SOLID Frente habitación: 1 colliders
+SOLID Frente habitación: 1 colliders
+SOLID Frente habitación: 1 colliders
+SOLID Dintel: 1 colliders
+SOLID Dintel: 1 colliders
+SOLID SofaDouble: 1 colliders
+SOLID TableRectangleShort: 1 colliders
+SOLID BedDouble: 1 colliders
+SOLID (Prb)Toilet: 4 colliders
+SOLID (Prb)KitchenSink: 3 colliders
+SOLID (Prb)Stove: 4 colliders
+SOLID (Prb)Fridge: 4 colliders
+SOLID LampTall: 1 colliders
+SOLID TASK_LAMP: 1 colliders
+SOLID TASK_DOOR: 1 colliders
+SOLID TASK_WINDOW: 1 colliders
+SOLID Sur izquierda ventana: 1 colliders
+SOLID Sur derecha ventana: 1 colliders
+SOLID Antepecho ventana: 1 colliders
+SOLID Dintel ventana: 1 colliders
+SPIDER 1 minY=0,002 radius=0,32: 64 route samples clear
+SPIDER 2 minY=0,002 radius=0,45: 64 route samples clear
+SPIDER 3 minY=0,002 radius=0,45: 64 route samples clear
+SPIDER 4 minY=0,002 radius=0,45: 64 route samples clear
+SPIDER 5 minY=0,002 radius=0,45: 64 route samples clear
+LEGACY INACTIVE NP_LEVEL5_FINAL
+LEGACY INACTIVE Old House scene
+LEGACY INACTIVE Nivel5_AutoSetup
+LEGACY INACTIVE cubitosuwu
+Main HUD: 1. No global selector, OpenXR or Player Settings edits.

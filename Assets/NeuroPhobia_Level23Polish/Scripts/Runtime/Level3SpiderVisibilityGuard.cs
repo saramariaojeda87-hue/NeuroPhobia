@@ -12,9 +12,13 @@ public sealed class Level3SpiderVisibilityGuard : MonoBehaviour
     [SerializeField] private Quaternion safeRotation = Quaternion.identity;
     [SerializeField] private float maximumDistance = 8f;
     [SerializeField] private float maximumVerticalDifference = 1.5f;
+    private Renderer[] cachedRenderers;
+    private Animator cachedAnimator;
+    private Rigidbody cachedBody;
 
     private void Awake()
     {
+        CacheSpider();
         RestoreSpider();
     }
 
@@ -31,9 +35,10 @@ public sealed class Level3SpiderVisibilityGuard : MonoBehaviour
         spider = spiderObject;
         safePosition = position;
         safeRotation = rotation;
+        CacheSpider();
     }
 
-    private void RestoreSpider()
+    private void CacheSpider()
     {
         if (spider == null)
         {
@@ -50,7 +55,13 @@ public sealed class Level3SpiderVisibilityGuard : MonoBehaviour
                 spider = match.gameObject;
             }
         }
+        cachedRenderers = spider ? spider.GetComponentsInChildren<Renderer>(true) : System.Array.Empty<Renderer>();
+        cachedAnimator = spider ? spider.GetComponentInChildren<Animator>(true) : null;
+        cachedBody = spider ? spider.GetComponent<Rigidbody>() : null;
+    }
 
+    private void RestoreSpider()
+    {
         if (spider == null)
         {
             return;
@@ -79,13 +90,13 @@ public sealed class Level3SpiderVisibilityGuard : MonoBehaviour
         }
 
         foreach (Renderer rendererComponent in
-                 spider.GetComponentsInChildren<Renderer>(true))
+                 cachedRenderers)
         {
-            rendererComponent.enabled = true;
+            if (rendererComponent) rendererComponent.enabled = true;
         }
 
         Animator animator =
-            spider.GetComponentInChildren<Animator>(true);
+            cachedAnimator;
 
         if (animator != null)
         {
@@ -94,7 +105,7 @@ public sealed class Level3SpiderVisibilityGuard : MonoBehaviour
             animator.enabled = true;
         }
 
-        Rigidbody body = spider.GetComponent<Rigidbody>();
+        Rigidbody body = cachedBody;
         if (body != null)
         {
             body.isKinematic = true;

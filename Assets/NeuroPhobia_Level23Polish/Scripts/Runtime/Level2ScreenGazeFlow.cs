@@ -40,9 +40,18 @@ public sealed class Level2ScreenGazeFlow : MonoBehaviour
     private float warningUntil;
     private bool completed;
     private float previousTimeScale = 1f;
+    private Camera[] cachedCameras;
+    private Transform[] cachedPlayers;
+    private CharacterController[] cachedControllers;
+    private Renderer[] cachedRenderers;
+    private static readonly string[] PreferredPlayers = { "NP_DesktopPlayer_Normalizado", "DesktopTestRig", "XR Origin (XR Rig)" };
 
     private void Start()
     {
+        cachedCameras = FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        cachedPlayers = FindObjectsByType<Transform>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        cachedControllers = FindObjectsByType<CharacterController>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        cachedRenderers = spiderTarget ? spiderTarget.GetComponentsInChildren<Renderer>(true) : System.Array.Empty<Renderer>();
         ResolveCamera();
         ResolvePlayer();
         if (completionPanel != null) completionPanel.SetActive(false);
@@ -173,25 +182,24 @@ public sealed class Level2ScreenGazeFlow : MonoBehaviour
     private void ResolveCamera()
     {
         if (Camera.main != null && Camera.main.isActiveAndEnabled) { playerCamera = Camera.main; return; }
-        playerCamera = FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None)
-            .FirstOrDefault(c => c != null && c.isActiveAndEnabled);
+        playerCamera = null;
+        foreach (var camera in cachedCameras) if (camera && camera.isActiveAndEnabled) { playerCamera = camera; break; }
     }
 
     private void ResolvePlayer()
     {
-        string[] preferred = { "NP_DesktopPlayer_Normalizado", "DesktopTestRig", "XR Origin (XR Rig)" };
-        foreach (string name in preferred)
+        foreach (string name in PreferredPlayers)
         {
-            GameObject candidate = GameObject.Find(name);
-            if (candidate != null && candidate.activeInHierarchy) { playerRoot = candidate.transform; return; }
+            foreach (var candidate in cachedPlayers)
+                if (candidate && candidate.name == name && candidate.gameObject.activeInHierarchy) { playerRoot = candidate; return; }
         }
-        CharacterController controller = FindFirstObjectByType<CharacterController>();
-        if (controller != null) playerRoot = controller.transform;
+        foreach (var controller in cachedControllers)
+            if (controller && controller.gameObject.activeInHierarchy) { playerRoot = controller.transform; return; }
     }
 
-    private static Vector3 GetTargetPoint(GameObject target)
+    private Vector3 GetTargetPoint(GameObject target)
     {
-        Renderer[] renderers = target.GetComponentsInChildren<Renderer>(true);
+        Renderer[] renderers = cachedRenderers;
         if (renderers.Length == 0) return target.transform.position;
         Bounds bounds = renderers[0].bounds;
         for (int i = 1; i < renderers.Length; i++) bounds.Encapsulate(renderers[i].bounds);

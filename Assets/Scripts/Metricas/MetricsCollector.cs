@@ -8,6 +8,8 @@ public class MetricsCollector : MonoBehaviour
     public Transform spider;
     public string spiderLayerName = "Spider";
 
+    private NeuroPhobiaControlModeSelector selector;
+    private Camera gazeCamera;
     private float levelStartTime;
     private float gazeTimeOnSpider;
     private int avoidanceAttempts;
@@ -24,6 +26,8 @@ public class MetricsCollector : MonoBehaviour
 
     private void Start()
     {
+        selector = FindFirstObjectByType<NeuroPhobiaControlModeSelector>();
+        gazeCamera = Camera.main;
         levelStartTime = Time.time;
         if (player == null && Camera.main != null) player = Camera.main.transform;
         if (player != null)
@@ -35,6 +39,12 @@ public class MetricsCollector : MonoBehaviour
 
     private void Update()
     {
+        var active = selector != null ? selector.ActiveGameplayCamera : gazeCamera;
+        if (active != null && gazeCamera != active)
+        {
+            gazeCamera = active; player = active.transform;
+            lastHeadRotation = player.rotation; lastPlayerPosition = player.position;
+        }
         TrackGaze();
         SampleMovement();
     }
@@ -70,14 +80,14 @@ public class MetricsCollector : MonoBehaviour
 
     private void TrackGaze()
     {
-        if (Camera.main == null) return;
-        Ray ray = new Ray(Camera.main.transform.position, Camera.main.transform.forward);
+        if (gazeCamera == null) return;
+        Ray ray = new Ray(gazeCamera.transform.position, gazeCamera.transform.forward);
         if (Physics.Raycast(ray, out RaycastHit hit, 50f))
         {
             bool isSpider = hit.collider.gameObject.layer == LayerMask.NameToLayer(spiderLayerName)
-                || hit.collider.name.ToLowerInvariant().Contains("spider")
-                || hit.collider.name.ToLowerInvariant().Contains("arana")
-                || hit.collider.name.ToLowerInvariant().Contains("araña");
+                || hit.collider.name.IndexOf("spider", System.StringComparison.OrdinalIgnoreCase) >= 0
+                || hit.collider.name.IndexOf("arana", System.StringComparison.OrdinalIgnoreCase) >= 0
+                || hit.collider.name.IndexOf("araña", System.StringComparison.OrdinalIgnoreCase) >= 0;
 
             if (isSpider) gazeTimeOnSpider += Time.deltaTime;
         }
