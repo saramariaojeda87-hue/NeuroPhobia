@@ -1,0 +1,14 @@
+Assets/External/**/*.png filter=lfs diff=lfs merge=lfs -text
+Assets/External/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+Assets/External/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/External/**/*.obj filter=lfs diff=lfs merge=lfs -text
+Assets/External/**/*.hdr filter=lfs diff=lfs merge=lfs -text
+Assets/Realistic[[:space:]]Tree/**/*.png filter=lfs diff=lfs merge=lfs -text
+Assets/Realistic[[:space:]]Tree/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+Assets/Realistic[[:space:]]Tree/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/External/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+Assets/External/**/*.exr filter=lfs diff=lfs merge=lfs -text
+Assets/External/**/*.dae filter=lfs diff=lfs merge=lfs -text
+Assets/Realistic[[:space:]]Tree/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+Assets/Realistic[[:space:]]Tree/**/*.exr filter=lfs diff=lfs merge=lfs -text
+Assets/Realistic[[:space:]]Tree/**/*.pdf filter=lfs diff=lfs merge=lfs -text

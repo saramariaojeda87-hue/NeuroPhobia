@@ -1,0 +1,12 @@
+LEVEL2_AUDIT_2026
+OBJECT|NP_ENV_NIVEL2_PARQUE_GRANDE_FINAL|exists=True|activeSelf=True|activeHierarchy=True|position=(0.3522, 0.0000, 1.8115)
+OBJECT|Roca_Realista|exists=True|activeSelf=True|activeHierarchy=True|position=(0.3000, 0.0000, 10.1015)
+OBJECT|NP_WolfSpider_Nivel2_Static|exists=True|activeSelf=True|activeHierarchy=True|position=(0.2737, 0.7293, 9.9564)
+OBJECT|NP_Nivel2_Limite_DistanciaSegura|exists=True|activeSelf=True|activeHierarchy=True|position=(0.0000, 0.0000, 0.0000)
+OBJECT|NP_Nivel2_MiradaEstable|exists=True|activeSelf=True|activeHierarchy=True|position=(0.0000, 0.0000, 0.0000)
+OBJECT|NP_DesktopPlayer_Normalizado|exists=True|activeSelf=True|activeHierarchy=True|position=(0.0000, 0.0000, 0.0000)
+OBJECT|NP_UI_NIVEL2_FIJA|exists=True|activeSelf=True|activeHierarchy=True|position=(320.0000, 240.0000, 0.0000)
+OBJECT|NP_Seleccion_Modo_Control|exists=True|activeSelf=True|activeHierarchy=True|position=(0.0000, 0.0000, 0.0000)
+ACTIVE_ROOT_CHILDREN|01_TERRENO_Y_CAMINOS=True,02_ARBOLES=True,03_ARBUSTOS_FLORES=True,04_ROCAS=True,05_BANCAS_Y_MOBILIARIO=False,06_CERCAS=True,07_ILUMINACION=True,08_ZONA_EXPOSICION=True,09_RESCATE_VISUAL_REALISTA=True
+MISSING_SCRIPTS|0
+BUILD_SCENES|Assets/Scenes/MainMenu.unity,Assets/Scenes/Nivel1.unity,Assets/Scenes/Nivel2.unity,Assets/Scenes/Nivel3.unity,Assets/Scenes/Nivel4.unity,Assets/Scenes/Nivel5.unity
